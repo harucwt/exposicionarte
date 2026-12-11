@@ -5,8 +5,6 @@ import './PillNav.css';
 export default function PillNav({
 	items,
 	activeHref,
-	logo = 'EA',
-	logoAlt = 'Exposición de arte',
 	onItemClick,
 	ariaLabel = 'Navegación principal'
 }) {
@@ -29,9 +27,6 @@ export default function PillNav({
 	return (
 		<GlassSurface className="pill-nav" borderRadius={999} blur={22}>
 			<nav ref={navRef} aria-label={ariaLabel}>
-				<a className="pill-nav__logo" href="#home" aria-label={logoAlt}>
-					{logo}
-				</a>
 				<button
 					className="pill-nav__toggle"
 					type="button"

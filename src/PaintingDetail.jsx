@@ -13,9 +13,11 @@ if (!painting) {
 const imageSrc = painting.image ? `./${painting.image}` : './placeholder.svg';
 
 function PaintingDetail() {
+	const categoryHref = `../categorias/${painting.collectionId}.html`;
+
 	return (
 		<>
-			<a className="painting-back" href="../index.html">Volver al catálogo</a>
+			<a className="painting-back" href={categoryHref}>Volver a la categoría</a>
 			<main className="painting-page">
 				<header className="painting-heading">
 					<p className="painting-number">Catálogo · {painting.id}</p>
