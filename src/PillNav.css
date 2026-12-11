@@ -9,24 +9,12 @@
 	gap: 8px;
 }
 
-.pill-nav__logo,
 .pill-nav__items a {
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
 	color: rgba(255, 255, 255, 0.76);
 	text-decoration: none;
-}
-
-.pill-nav__logo {
-	width: 42px;
-	height: 42px;
-	flex: 0 0 auto;
-	border-radius: 50%;
-	background: linear-gradient(145deg, #f2d4ff, #8a67ff);
-	color: #160e24;
-	font-weight: 800;
-	letter-spacing: -0.04em;
 }
 
 .pill-nav__items {

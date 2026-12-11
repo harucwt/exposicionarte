@@ -1,7 +1,7 @@
 # Exposición de arte
 
-Catálogo dividido en cinco secciones, con fondo animado GhostFibers, navegación
-PillNav en superficie glass y fichas individuales generadas automáticamente.
+Carrusel de cinco categorías con navegación PillNav y fichas individuales
+generadas automáticamente.
 
 ## Desarrollo
 
@@ -31,6 +31,6 @@ catálogo dentro de `overrides`:
 }
 ```
 
-Coloca la imagen en `pinturas/` y ejecuta `npm run build`. El catálogo, sus
-agrupaciones y las páginas `pinturas/001.html` a `pinturas/169.html` se generan
-sin editar componentes manualmente.
+Coloca la imagen en `pinturas/` y ejecuta `npm run build`. El carrusel, las
+páginas de categoría y las fichas `pinturas/001.html` a `pinturas/169.html` se
+generan sin editar componentes manualmente.
