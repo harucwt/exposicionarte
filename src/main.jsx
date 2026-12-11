@@ -1,104 +1,141 @@
+import { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import FlexCarousel from './FlexCarousel.jsx';
-import LiquidEther from './LiquidEther.jsx';
-import { paintings } from './paintings.js';
+import GhostFibers from './GhostFibers.jsx';
+import PillNav from './PillNav.jsx';
+import { collections, paintingsByCollection } from './paintings.js';
 import './main.css';
 
-function createPlaceholderImage() {
-	const canvas = document.createElement('canvas');
-	canvas.width = 320;
-	canvas.height = 240;
-	const context = canvas.getContext('2d');
-	if (!context) throw new Error('Canvas 2D is required to create painting placeholders.');
+const navigationItems = [
+	{ label: 'Home', href: '#home' },
+	{ label: 'About', href: '#about' },
+	{ label: 'Mapa', href: '#mapa' }
+];
 
-	const background = context.createLinearGradient(0, 0, canvas.width, canvas.height);
-	background.addColorStop(0, '#241638');
-	background.addColorStop(0.52, '#503080');
-	background.addColorStop(1, '#110c1e');
-	context.fillStyle = background;
-	context.fillRect(0, 0, canvas.width, canvas.height);
+function PaintingCard({ painting, accent }) {
+	const image = painting.image ? `./pinturas/${painting.image}` : './pinturas/placeholder.svg';
 
-	context.globalAlpha = 0.62;
-	context.fillStyle = '#ff9ffc';
-	context.beginPath();
-	context.ellipse(94, 94, 92, 48, -0.5, 0, Math.PI * 2);
-	context.fill();
-	context.fillStyle = '#5227ff';
-	context.beginPath();
-	context.ellipse(235, 164, 112, 52, -0.5, 0, Math.PI * 2);
-	context.fill();
-	context.globalAlpha = 1;
-	context.fillStyle = 'rgba(255, 255, 255, 0.88)';
-	context.font = '600 13px sans-serif';
-	context.letterSpacing = '3px';
-	context.textAlign = 'center';
-	context.fillText('IMAGEN PENDIENTE', canvas.width / 2, canvas.height / 2 + 5);
-
-	return canvas.toDataURL('image/png');
+	return (
+		<a className="painting-card" href={painting.href} style={{ '--card-accent': accent }}>
+			<div className="painting-card__image">
+				<img src={image} alt={painting.alt} loading="lazy" />
+				<span>{painting.id}</span>
+			</div>
+			<div className="painting-card__copy">
+				<h3>{painting.title}</h3>
+				<p>{painting.subtitle}</p>
+			</div>
+		</a>
+	);
 }
 
-const placeholderImage = createPlaceholderImage();
-const carouselPaintings = paintings.map(painting => ({
-	...painting,
-	src: painting.image ? `./pinturas/${painting.image}` : placeholderImage
-}));
+function CollectionSection({ collection, index }) {
+	const items = paintingsByCollection[collection.id];
 
-function openPainting(_index, painting) {
-	if (!painting?.href) {
-		throw new Error('The selected painting is missing its detail page URL.');
-	}
-	window.location.assign(painting.href);
+	return (
+		<section
+			className="collection-section"
+			id={collection.id}
+			aria-labelledby={`${collection.id}-title`}
+			style={{ '--section-accent': collection.accent }}
+		>
+			<header className="collection-section__header">
+				<p>Sección {String(index + 1).padStart(2, '0')}</p>
+				<h2 id={`${collection.id}-title`}>{collection.title}</h2>
+				<div>
+					<span>{items.length} obras</span>
+					<p>{collection.description}</p>
+				</div>
+			</header>
+			<div className="painting-grid">
+				{items.map(painting => (
+					<PaintingCard key={painting.id} painting={painting} accent={collection.accent} />
+				))}
+			</div>
+		</section>
+	);
 }
 
 function App() {
+	const [activeHref, setActiveHref] = useState('#home');
+
+	useEffect(() => {
+		const syncHash = () => setActiveHref(window.location.hash || '#home');
+		syncHash();
+		window.addEventListener('hashchange', syncHash);
+		return () => window.removeEventListener('hashchange', syncHash);
+	}, []);
+
 	return (
 		<>
-			<div className="ether-layer" aria-hidden="true">
-				<LiquidEther
-					colors={['#5227FF', '#FF9FFC', '#B497CF']}
-					mouseForce={20}
-					cursorSize={100}
-					persistence={0.75}
-					autoDemo
-					autoSpeed={0.5}
-					autoIntensity={2.2}
-					intensity={1}
-					viscosity={0}
-					resolution={0.5}
-					clickBurst
-					bounceEdges={false}
+			<div className="fibers-layer" aria-hidden="true">
+				<GhostFibers
+					glowColor="#8b5cf6"
+					lineColor="#dfd1fc"
+					secondaryColor="#6f4ac5"
+					threads={72}
+					twist={1.2}
+					speed={0.42}
+					volume={0.7}
+					mouseInteraction
+					hoverEffect="focus"
+					pulseOnClick
 					intro
-					lightMode={false}
 				/>
 			</div>
-			<main className="gallery-home">
-				<section className="gallery-carousel" aria-label="Catálogo de pinturas">
-					<FlexCarousel
-						items={carouselPaintings}
-						preset="liquid"
-						intro="rise"
-						cardHeight={0.5}
-						gap={12}
-						squeeze={0.2}
-						focusOnClick={false}
-						captions
-						fit="natural"
-						radius={0}
-						lensWidth={0.74}
-						lensHeight={1.18}
-						tilt={62}
-						roundness={1}
-						bend={0.34}
-						reach={0.38}
-						curl="twist"
-						dispersion={0.45}
-						liquid={0}
-						followCursor={false}
-						autoplay={false}
-						interval={4}
-						captureWheel
-						onSelect={openPainting}
-					/>
+
+			<header className="site-header">
+				<PillNav
+					items={navigationItems}
+					activeHref={activeHref}
+					logo="EA"
+					logoAlt="Ir al inicio"
+					onItemClick={(_event, item) => setActiveHref(item.href)}
+				/>
+			</header>
+
+			<main id="home" className="exhibition-home">
+				<section className="hero" aria-labelledby="hero-title">
+					<p className="eyebrow">Exposición colectiva · 2026</p>
+					<h1 id="hero-title">
+						El color como
+						<span>lenguaje visual</span>
+					</h1>
+					<p>
+						Cinco recorridos para observar cómo el color construye paisajes, emociones,
+						formas y nuevas formas de mirar.
+					</p>
+					<a href="#descubriendo-el-color">Explorar la colección</a>
+				</section>
+
+				<div className="collection-list">
+					{collections.map((collection, index) => (
+						<CollectionSection key={collection.id} collection={collection} index={index} />
+					))}
+				</div>
+
+				<section id="about" className="info-section" aria-labelledby="about-title">
+					<p className="eyebrow">About</p>
+					<h2 id="about-title">Una exposición hecha para mirar de otra manera</h2>
+					<p>
+						Esta muestra reúne obras organizadas por recorridos cromáticos. Cada sección
+						propone una conversación distinta entre color, paisaje, abstracción, emoción
+						y aprendizaje.
+					</p>
+				</section>
+
+				<section id="mapa" className="map-section" aria-labelledby="map-title">
+					<header>
+						<p className="eyebrow">Mapa</p>
+						<h2 id="map-title">Recorrido de la exposición</h2>
+					</header>
+					<div className="map-route">
+						{collections.map((collection, index) => (
+							<a key={collection.id} href={`#${collection.id}`}>
+								<span>{String(index + 1).padStart(2, '0')}</span>
+								<strong>{collection.title}</strong>
+							</a>
+						))}
+					</div>
 				</section>
 			</main>
 		</>

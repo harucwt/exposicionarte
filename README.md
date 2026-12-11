@@ -1,9 +1,7 @@
 # Exposición de arte
 
-Fondo LiquidEther en React, con JSX y CSS separados. El componente usa WebGL2;
-si el navegador no puede crear ese contexto, se muestra un fondo CSS de respaldo.
-Las fichas individuales reutilizan una tarjeta volteable y un plano provisional
-de la exposición.
+Catálogo dividido en cinco secciones, con fondo animado GhostFibers, navegación
+PillNav en superficie glass y fichas individuales generadas automáticamente.
 
 ## Desarrollo
 
@@ -12,6 +10,27 @@ npm install
 npm run build
 ```
 
-Después de compilar, abre `index.html`. Las fichas numeradas se encuentran en
-`pinturas/001.html` a `pinturas/030.html`; sus imágenes, datos y plano se pueden
-reemplazar al contar con los materiales definitivos.
+Después de compilar, abre `index.html`.
+
+## Añadir o actualizar pinturas
+
+Edita `src/data/paintings.json`. Cada colección define su `id`, título,
+descripción, cantidad y color. Para personalizar una obra, agrega su número de
+catálogo dentro de `overrides`:
+
+```json
+{
+  "overrides": {
+    "001": {
+      "title": "Nombre de la obra",
+      "subtitle": "Autor o técnica",
+      "alt": "Descripción accesible",
+      "image": "mi-pintura.jpg"
+    }
+  }
+}
+```
+
+Coloca la imagen en `pinturas/` y ejecuta `npm run build`. El catálogo, sus
+agrupaciones y las páginas `pinturas/001.html` a `pinturas/169.html` se generan
+sin editar componentes manualmente.
