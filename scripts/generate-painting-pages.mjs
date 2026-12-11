@@ -1,7 +1,6 @@
 import { access, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { paintings } from '../src/paintings.js';
 
 const projectRoot = fileURLToPath(new URL('../', import.meta.url));
 const pagesDirectory = resolve(projectRoot, 'pinturas');
@@ -77,7 +76,7 @@ function pageTemplate(painting) {
 `;
 }
 
-export async function generatePaintingPages() {
+export async function generatePaintingPages(paintings) {
 	await mkdir(pagesDirectory, { recursive: true });
 	const seenIds = new Set();
 	let generated = 0;

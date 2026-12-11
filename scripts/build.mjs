@@ -1,7 +1,10 @@
 import { build } from 'esbuild';
+import { generatePaintings } from './generate-paintings.mjs';
 import { generatePaintingPages } from './generate-painting-pages.mjs';
 
-await generatePaintingPages();
+await generatePaintings();
+const { paintings } = await import('../src/paintings.js');
+await generatePaintingPages(paintings);
 await build({
 	entryPoints: ['src/main.jsx'],
 	bundle: true,

@@ -1,0 +1,40 @@
+{
+  "collections": [
+    {
+      "id": "descubriendo-el-color",
+      "title": "Descubriendo el color",
+      "description": "Una aproximación a la intensidad, el contraste y la sensibilidad cromática.",
+      "count": 49,
+      "accent": "#ff9ffc"
+    },
+    {
+      "id": "color-transforma-paisaje",
+      "title": "El color transforma el paisaje",
+      "description": "Paisajes reinterpretados a través de luces, atmósferas y colores nuevos.",
+      "count": 30,
+      "accent": "#a7f3d0"
+    },
+    {
+      "id": "arte-abstraccion",
+      "title": "El arte y la abstracción",
+      "description": "Formas, ritmos y composiciones que liberan la imagen de lo figurativo.",
+      "count": 30,
+      "accent": "#fbbf24"
+    },
+    {
+      "id": "color-emociones",
+      "title": "Color y emociones",
+      "description": "Obras donde el color se convierte en lenguaje, energía y sentimiento.",
+      "count": 30,
+      "accent": "#f472b6"
+    },
+    {
+      "id": "ib",
+      "title": "IB (Bachillerato Internacional)",
+      "description": "Selección vinculada al proceso creativo, la investigación y el programa IB.",
+      "count": 30,
+      "accent": "#93c5fd"
+    }
+  ],
+  "overrides": {}
+}
