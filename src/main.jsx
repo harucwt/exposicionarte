@@ -96,18 +96,14 @@ function App() {
 				</section>
 
 				<section id="mapa" className="map-section" aria-labelledby="map-title">
-					<header>
-						<p className="eyebrow">Mapa</p>
-						<h2 id="map-title">Recorrido de la exposición</h2>
-					</header>
-					<div className="map-route">
-						{collections.map((collection, index) => (
-							<a key={collection.id} href={`#${collection.id}`}>
-								<span>{String(index + 1).padStart(2, '0')}</span>
-								<strong>{collection.title}</strong>
-							</a>
-						))}
-					</div>
+					<h2 id="map-title" className="visually-hidden">
+						Mapa de la exposición
+					</h2>
+					<img
+						className="map-section__image"
+						src="./pinturas/plano-referencia.png"
+						alt="Plano de referencia del recorrido de la exposición"
+					/>
 				</section>
 			</main>
 		</>
