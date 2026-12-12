@@ -55,11 +55,25 @@ a {
 }
 
 .category-carousel {
+	position: relative;
 	width: 100%;
 	min-height: 100vh;
 	min-height: 100dvh;
 	height: 100dvh;
 	padding-top: 88px;
+}
+
+.category-carousel__fibers {
+	position: absolute;
+	inset: 0;
+	z-index: 0;
+	opacity: 0.72;
+	pointer-events: none;
+}
+
+.category-carousel > :not(.category-carousel__fibers) {
+	position: relative;
+	z-index: 1;
 }
 
 .eyebrow {

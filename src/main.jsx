@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import FlexCarousel from './FlexCarousel.jsx';
+import GhostFibers from './GhostFibers.jsx';
 import PillNav from './PillNav.jsx';
 import { collections } from './paintings.js';
 import './main.css';
@@ -42,6 +43,19 @@ function App() {
 
 			<main id="home" className="exhibition-home">
 				<section className="category-carousel" aria-label="Categorías de la exposición">
+					<GhostFibers
+						className="category-carousel__fibers"
+						glowColor="#8b5cf6"
+						lineColor="#dfd1fc"
+						layers={3}
+						twist={1.2}
+						threads={72}
+						fiberStyle="dots"
+						depthOfField={0.85}
+						hoverEffect="focus"
+						intro
+						mouseInteraction
+					/>
 					<FlexCarousel
 						items={categoryItems}
 						preset="liquid"
