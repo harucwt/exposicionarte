@@ -68,35 +68,18 @@
 }
 
 @media (max-width: 560px) {
-	.pill-nav nav {
-		position: relative;
-	}
-
 	.pill-nav__toggle {
-		display: block;
+		display: none;
 	}
 
 	.pill-nav__items {
-		position: absolute;
-		top: calc(100% + 10px);
-		right: 0;
-		display: none;
-		width: 210px;
-		padding: 8px;
-		border: 1px solid rgba(255, 255, 255, 0.12);
-		border-radius: 22px;
-		background: rgba(13, 8, 25, 0.88);
-		box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
-		-webkit-backdrop-filter: blur(18px);
-		backdrop-filter: blur(18px);
-	}
-
-	.pill-nav__items.is-open {
-		display: grid;
+		width: 100%;
+		justify-content: center;
 	}
 
 	.pill-nav__items a {
-		width: 100%;
-		justify-content: flex-start;
+		min-height: 40px;
+		padding-inline: clamp(10px, 4vw, 18px);
+		font-size: clamp(0.78rem, 3.5vw, 0.92rem);
 	}
 }
