@@ -71,10 +71,10 @@ function App() {
 						lensHeight={1.18}
 						tilt={62}
 						roundness={1}
-						bend={0.34}
-						reach={0.38}
-						curl="twist"
-						dispersion={0.45}
+						bend={0}
+						reach={0}
+						curl="none"
+						dispersion={0}
 						liquid={0}
 						followCursor={false}
 						autoplay={false}
