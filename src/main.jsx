@@ -8,8 +8,8 @@ import './main.css';
 
 const navigationItems = [
 	{ label: 'Home', href: '#home' },
-	{ label: 'About', href: '#about' },
-	{ label: 'Mapa', href: '#mapa' }
+	{ label: 'Mapa', href: '#mapa' },
+	{ label: 'Créditos', href: '#creditos' }
 ];
 
 const categoryItems = collections.map((collection, index) => ({
@@ -85,16 +85,6 @@ function App() {
 					/>
 				</section>
 
-				<section id="about" className="info-section" aria-labelledby="about-title">
-					<p className="eyebrow">About</p>
-					<h2 id="about-title">Una exposición hecha para mirar de otra manera</h2>
-					<p>
-						Esta muestra reúne obras organizadas por recorridos cromáticos. Cada sección
-						propone una conversación distinta entre color, paisaje, abstracción, emoción
-						y aprendizaje.
-					</p>
-				</section>
-
 				<section id="mapa" className="map-section" aria-labelledby="map-title">
 					<h2 id="map-title" className="visually-hidden">
 						Mapa de la exposición
@@ -104,6 +94,14 @@ function App() {
 						src="./pinturas/plano-referencia.png"
 						alt="Plano de referencia del recorrido de la exposición"
 					/>
+				</section>
+
+				<section id="creditos" className="info-section" aria-labelledby="credits-title">
+					<p className="eyebrow">Créditos</p>
+					<h2 id="credits-title">Créditos</h2>
+					<p>
+						(creditos o no se que poner aca)
+					</p>
 				</section>
 			</main>
 		</>
