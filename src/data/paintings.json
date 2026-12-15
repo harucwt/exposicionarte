@@ -45,11 +45,14 @@
   ],
   "overrides": {
     "170": {
-      "title": "Bhowmik",
-      "artist": "Bhowmik",
-      "gradeSection": "4",
+      "title": "Prashant Bhowmik",
+      "artist": "Prashant Bhowmik",
+      "gradeSection": "4 y 4A",
       "image": "imagenes/Zona 3/Bhowmik 4.jpg",
-      "alt": "Pintura de Bhowmik"
+      "additionalImages": [
+        "imagenes/Zona 3/Prashant Bhowmik 4A.jpg"
+      ],
+      "alt": "Pintura de Prashant Bhowmik"
     },
     "171": {
       "title": "Cadiman",
@@ -202,7 +205,7 @@
       "title": "Prashant Bhowmik",
       "artist": "Prashant Bhowmik",
       "gradeSection": "4A",
-      "image": "imagenes/Zona 3/Prashant Bhowmik 4A.jpg",
+      "mergedInto": "170",
       "alt": "Pintura de Prashant Bhowmik"
     },
     "193": {

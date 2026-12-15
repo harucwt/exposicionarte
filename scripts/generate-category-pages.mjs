@@ -63,7 +63,9 @@ export async function generateCategoryPages(paintings, collections) {
 	await mkdir(pagesDirectory, { recursive: true });
 
 	for (const collection of collections) {
-		const items = paintings.filter(painting => painting.collectionId === collection.id);
+		const items = paintings.filter(painting =>
+			painting.collectionId === collection.id && !painting.mergedInto
+		);
 		await writeFile(
 			resolve(pagesDirectory, `${collection.id}.html`),
 			pageTemplate(collection, items),

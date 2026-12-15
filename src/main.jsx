@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client';
 import FlexCarousel from './FlexCarousel.jsx';
 import GhostFibers from './GhostFibers.jsx';
 import PillNav from './PillNav.jsx';
-import { collections } from './paintings.js';
+import { collections, paintings } from './paintings.js';
 import './main.css';
 
 const navigationItems = [
@@ -16,7 +16,9 @@ const categoryItems = collections.map((collection, index) => ({
 	src: `./categorias/${String(index + 1).padStart(2, '0')}.svg`,
 	alt: `Categoría ${collection.title}`,
 	title: collection.title,
-	subtitle: `${collection.count} obras`,
+	subtitle: `${paintings.filter(painting =>
+		painting.collectionId === collection.id && !painting.mergedInto
+	).length} obras`,
 	href: `./categorias/${collection.id}.html`
 }));
 

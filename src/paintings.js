@@ -1737,11 +1737,14 @@ export const paintings = [
   {
     "id": "170",
     "collectionId": "zona-3",
-    "title": "Bhowmik",
-    "artist": "Bhowmik",
-    "gradeSection": "4",
+    "title": "Prashant Bhowmik",
+    "artist": "Prashant Bhowmik",
+    "gradeSection": "4 y 4A",
+    "additionalImages": [
+      "imagenes/Zona 3/Prashant Bhowmik 4A.jpg"
+    ],
     "subtitle": "Zona 3",
-    "alt": "Pintura de Bhowmik",
+    "alt": "Pintura de Prashant Bhowmik",
     "image": "imagenes/Zona 3/Bhowmik 4.jpg",
     "src": "./pinturas/imagenes/Zona 3/Bhowmik 4.jpg",
     "href": "./pinturas/170.html"
@@ -2004,10 +2007,11 @@ export const paintings = [
     "title": "Prashant Bhowmik",
     "artist": "Prashant Bhowmik",
     "gradeSection": "4A",
+    "mergedInto": "170",
     "subtitle": "Zona 3",
     "alt": "Pintura de Prashant Bhowmik",
-    "image": "imagenes/Zona 3/Prashant Bhowmik 4A.jpg",
-    "src": "./pinturas/imagenes/Zona 3/Prashant Bhowmik 4A.jpg",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
     "href": "./pinturas/192.html"
   },
   {

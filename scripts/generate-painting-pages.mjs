@@ -76,6 +76,26 @@ function pageTemplate(painting) {
 `;
 }
 
+function mergedPageTemplate(painting) {
+	const title = escapeHtml(painting.title);
+	const target = `./${painting.mergedInto}.html`;
+	return `<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+	<meta http-equiv="refresh" content="0; url=${target}">
+	<meta name="theme-color" content="#090711">
+	<title>${title} | Exposición de Arte</title>
+</head>
+<body>
+	<p>Esta pintura está agrupada en la <a href="${target}">ficha ${painting.mergedInto}</a>.</p>
+	<script>window.location.replace(${JSON.stringify(target)});</script>
+</body>
+</html>
+`;
+}
+
 export async function generatePaintingPages(paintings) {
 	await mkdir(pagesDirectory, { recursive: true });
 	const seenIds = new Set();
@@ -95,9 +115,14 @@ export async function generatePaintingPages(paintings) {
 		seenIds.add(painting.id);
 
 		const pagePath = resolve(pagesDirectory, `${painting.id}.html`);
-		const page = pageTemplate(painting);
+		const page = painting.mergedInto ? mergedPageTemplate(painting) : pageTemplate(painting);
 		if (await pageExists(pagePath)) {
 			const existingPage = await readFile(pagePath, 'utf8');
+			if (painting.mergedInto && existingPage !== page) {
+				await writeFile(pagePath, page, { encoding: 'utf8' });
+				migrated++;
+				continue;
+			}
 			if (existingPage === legacyPageTemplate(painting, image)) {
 				await writeFile(pagePath, page, { encoding: 'utf8' });
 				migrated++;

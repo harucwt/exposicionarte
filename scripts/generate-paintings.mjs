@@ -4,6 +4,10 @@ import { fileURLToPath } from 'node:url';
 const projectRoot = fileURLToPath(new URL('../', import.meta.url));
 const dataPath = `${projectRoot}src/data/paintings.json`;
 const outputPath = `${projectRoot}src/paintings.js`;
+const isValidImagePath = image =>
+	typeof image === 'string' && image.split('/').every(segment =>
+		segment && segment !== '.' && segment !== '..' && !/[\\\0-\x1f]/.test(segment)
+	);
 
 export async function generatePaintings() {
 	const data = JSON.parse(await readFile(dataPath, 'utf8'));
@@ -24,12 +28,12 @@ export async function generatePaintings() {
 			const override = data.overrides?.[id] ?? {};
 			const title = override.title || `Pintura ${id}`;
 			const image = override.image || null;
+			const additionalImages = override.additionalImages || [];
 			const subtitle = override.subtitle || collection.title;
 			const alt = override.alt || `Imagen provisional de ${title}`;
 
-			if (image && !image.split('/').every(segment =>
-				segment && segment !== '.' && segment !== '..' && !/[\\\0-\x1f]/.test(segment)
-			)) {
+			if ((image && !isValidImagePath(image)) ||
+				!Array.isArray(additionalImages) || additionalImages.some(path => !isValidImagePath(path))) {
 				throw new Error(`Invalid image filename for painting ${id}`);
 			}
 
@@ -39,6 +43,8 @@ export async function generatePaintings() {
 				title,
 				...(override.artist ? { artist: override.artist } : {}),
 				...(override.gradeSection ? { gradeSection: override.gradeSection } : {}),
+				...(additionalImages.length ? { additionalImages } : {}),
+				...(override.mergedInto ? { mergedInto: override.mergedInto } : {}),
 				subtitle,
 				alt,
 				image,

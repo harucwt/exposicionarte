@@ -10,7 +10,9 @@ if (!painting) {
 	throw new Error(`No painting is registered for page ${window.location.pathname}.`);
 }
 
-const imageSrc = painting.image ? `./${painting.image}` : './placeholder.svg';
+const imageSrcs = [painting.image, ...(painting.additionalImages || [])]
+	.filter(Boolean)
+	.map(image => `./${image}`);
 
 function PaintingDetail() {
 	const categoryHref = `../categorias/${painting.collectionId}.html`;
@@ -29,11 +31,24 @@ function PaintingDetail() {
 						className="painting-flip-card"
 						ariaLabel={`Tarjeta de ${painting.title}. Pulsa o arrastra para ver la ficha técnica.`}
 						front={
-							<img
-								className="painting-art"
-								src={imageSrc}
-								alt={painting.alt}
-							/>
+							imageSrcs.length > 1 ? (
+								<div className="painting-art-pair">
+									{imageSrcs.map((src, index) => (
+										<img
+											key={src}
+											className="painting-art"
+											src={src}
+											alt={index === 0 ? painting.alt : `Pintura adicional de ${painting.artist || painting.title}`}
+										/>
+									))}
+								</div>
+							) : (
+								<img
+									className="painting-art"
+									src={imageSrcs[0] || './placeholder.svg'}
+									alt={painting.alt}
+								/>
+							)
 						}
 						back={
 							<div className="painting-card-back">
