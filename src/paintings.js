@@ -1739,9 +1739,12 @@ export const paintings = [
     "collectionId": "zona-3",
     "title": "Prashant Bhowmik",
     "artist": "Prashant Bhowmik",
-    "gradeSection": "4 y 4A",
-    "additionalImages": [
-      "imagenes/Zona 3/Prashant Bhowmik 4A.jpg"
+    "gradeSection": "4A",
+    "additionalArtworks": [
+      {
+        "image": "imagenes/Zona 3/Prashant Bhowmik 4A.jpg",
+        "gradeSection": "4A"
+      }
     ],
     "subtitle": "Zona 3",
     "alt": "Pintura de Prashant Bhowmik",
@@ -1779,6 +1782,12 @@ export const paintings = [
     "title": "Cespedes",
     "artist": "Cespedes",
     "gradeSection": "4B",
+    "additionalArtworks": [
+      {
+        "image": "imagenes/Zona 3/Cespedes 4B.jpg",
+        "gradeSection": "4B"
+      }
+    ],
     "subtitle": "Zona 3",
     "alt": "Pintura de Cespedes",
     "image": "imagenes/Zona 3/Cespedes 4B(1).jpg",
@@ -1791,10 +1800,11 @@ export const paintings = [
     "title": "Cespedes",
     "artist": "Cespedes",
     "gradeSection": "4B",
+    "mergedInto": "173",
     "subtitle": "Zona 3",
     "alt": "Pintura de Cespedes",
-    "image": "imagenes/Zona 3/Cespedes 4B.jpg",
-    "src": "./pinturas/imagenes/Zona 3/Cespedes 4B.jpg",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
     "href": "./pinturas/174.html"
   },
   {
@@ -1803,6 +1813,12 @@ export const paintings = [
     "title": "Derek Caldrin",
     "artist": "Derek Caldrin",
     "gradeSection": "6B",
+    "additionalArtworks": [
+      {
+        "image": "imagenes/Zona 3/Derek Caldrin 6B.jpg",
+        "gradeSection": "6B"
+      }
+    ],
     "subtitle": "Zona 3",
     "alt": "Pintura de Derek Caldrin",
     "image": "imagenes/Zona 3/Derek Caldrin 6B 2.jpg",
@@ -1815,10 +1831,11 @@ export const paintings = [
     "title": "Derek Caldrin",
     "artist": "Derek Caldrin",
     "gradeSection": "6B",
+    "mergedInto": "175",
     "subtitle": "Zona 3",
     "alt": "Pintura de Derek Caldrin",
-    "image": "imagenes/Zona 3/Derek Caldrin 6B.jpg",
-    "src": "./pinturas/imagenes/Zona 3/Derek Caldrin 6B.jpg",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
     "href": "./pinturas/176.html"
   },
   {
@@ -1848,11 +1865,17 @@ export const paintings = [
   {
     "id": "179",
     "collectionId": "zona-3",
-    "title": "Fernandez",
-    "artist": "Fernandez",
+    "title": "Fernandez Trinidad",
+    "artist": "Fernandez Trinidad",
     "gradeSection": "5A",
+    "additionalArtworks": [
+      {
+        "image": "imagenes/Zona 3/Fernandez Trinidad 6A.jpg",
+        "gradeSection": "6A"
+      }
+    ],
     "subtitle": "Zona 3",
-    "alt": "Pintura de Fernandez",
+    "alt": "Pintura de Fernandez Trinidad",
     "image": "imagenes/Zona 3/Fernandez 5A.jpg",
     "src": "./pinturas/imagenes/Zona 3/Fernandez 5A.jpg",
     "href": "./pinturas/179.html"
@@ -1863,10 +1886,11 @@ export const paintings = [
     "title": "Fernandez Trinidad",
     "artist": "Fernandez Trinidad",
     "gradeSection": "6A",
+    "mergedInto": "179",
     "subtitle": "Zona 3",
     "alt": "Pintura de Fernandez Trinidad",
-    "image": "imagenes/Zona 3/Fernandez Trinidad 6A.jpg",
-    "src": "./pinturas/imagenes/Zona 3/Fernandez Trinidad 6A.jpg",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
     "href": "./pinturas/180.html"
   },
   {
@@ -1923,6 +1947,12 @@ export const paintings = [
     "title": "Josué",
     "artist": "Josué",
     "gradeSection": "4B",
+    "additionalArtworks": [
+      {
+        "image": "imagenes/Zona 3/Josué 4B.jpg",
+        "gradeSection": "4B"
+      }
+    ],
     "subtitle": "Zona 3",
     "alt": "Pintura de Josué",
     "image": "imagenes/Zona 3/Josué 4B(1).jpg",
@@ -1935,10 +1965,11 @@ export const paintings = [
     "title": "Josué",
     "artist": "Josué",
     "gradeSection": "4B",
+    "mergedInto": "185",
     "subtitle": "Zona 3",
     "alt": "Pintura de Josué",
-    "image": "imagenes/Zona 3/Josué 4B.jpg",
-    "src": "./pinturas/imagenes/Zona 3/Josué 4B.jpg",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
     "href": "./pinturas/186.html"
   },
   {

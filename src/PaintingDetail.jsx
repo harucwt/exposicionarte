@@ -10,9 +10,18 @@ if (!painting) {
 	throw new Error(`No painting is registered for page ${window.location.pathname}.`);
 }
 
-const imageSrcs = [painting.image, ...(painting.additionalImages || [])]
-	.filter(Boolean)
-	.map(image => `./${image}`);
+const artworks = [
+	...(painting.image ? [{
+		image: painting.image,
+		alt: painting.alt,
+		gradeSection: painting.gradeSection
+	}] : []),
+	...(painting.additionalArtworks || [])
+];
+
+if (artworks.length === 0) {
+	artworks.push({ image: null, alt: painting.alt, gradeSection: painting.gradeSection });
+}
 
 function PaintingDetail() {
 	const categoryHref = `../categorias/${painting.collectionId}.html`;
@@ -26,61 +35,51 @@ function PaintingDetail() {
 					<h1>{painting.title}</h1>
 				</header>
 
-				<section className="painting-card-section" aria-label={`Tarjeta de ${painting.title}`}>
-					<FlipCard
-						className="painting-flip-card"
-						ariaLabel={`Tarjeta de ${painting.title}. Pulsa o arrastra para ver la ficha técnica.`}
-						front={
-							imageSrcs.length > 1 ? (
-								<div className="painting-art-pair">
-									{imageSrcs.map((src, index) => (
-										<img
-											key={src}
-											className="painting-art"
-											src={src}
-											alt={index === 0 ? painting.alt : `Pintura adicional de ${painting.artist || painting.title}`}
-										/>
-									))}
-								</div>
-							) : (
+				<section className="painting-card-section" aria-label={`Tarjetas de ${painting.title}`}>
+					{artworks.map((artwork, index) => (
+						<FlipCard
+							key={artwork.image || `placeholder-${index}`}
+							className="painting-flip-card"
+							ariaLabel={`Tarjeta ${index + 1} de ${artworks.length} de ${painting.title}. Pulsa o arrastra para ver la ficha técnica.`}
+							front={
 								<img
 									className="painting-art"
-									src={imageSrcs[0] || './placeholder.svg'}
-									alt={painting.alt}
+									src={artwork.image ? `./${artwork.image}` : './placeholder.svg'}
+									alt={artwork.alt || `Pintura de ${painting.artist || painting.title}`}
 								/>
-							)
-						}
-						back={
-							<div className="painting-card-back">
-								<p className="card-eyebrow">Ficha técnica</p>
-								<dl className="painting-facts">
-									<div><dt>Artista</dt><dd>{painting.artist || 'Por definir'}</dd></div>
-									{painting.gradeSection && (
-										<div><dt>Grado y sección</dt><dd>{painting.gradeSection}</dd></div>
-									)}
-								</dl>
-							</div>
-						}
-						axis="y"
-						flipOnClick
-						draggable
-						tilt
-						tiltMax={12}
-						glare
-						glareOpacity={0.18}
-						hoverScale={1.02}
-						perspective={1100}
-						stiffness={170}
-						damping={20}
-						width={360}
-						height={460}
-						radius={4}
-						background="#171020"
-						color="#f7f1fb"
-						shadow
-						shadowColor="#000000"
-						shadowOpacity={0.48}
-					/>
+							}
+							back={
+								<div className="painting-card-back">
+									<p className="card-eyebrow">Ficha técnica</p>
+									<dl className="painting-facts">
+										<div><dt>Artista</dt><dd>{painting.artist || 'Por definir'}</dd></div>
+										{artwork.gradeSection && (
+											<div><dt>Grado y sección</dt><dd>{artwork.gradeSection}</dd></div>
+										)}
+									</dl>
+								</div>
+							}
+							axis="y"
+							flipOnClick
+							draggable
+							tilt
+							tiltMax={12}
+							glare
+							glareOpacity={0.18}
+							hoverScale={1.02}
+							perspective={1100}
+							stiffness={170}
+							damping={20}
+							width={360}
+							height={460}
+							radius={4}
+							background="#171020"
+							color="#f7f1fb"
+							shadow
+							shadowColor="#000000"
+							shadowOpacity={0.48}
+						/>
+					))}
 					<p className="card-hint">Haz clic o arrastra la tarjeta para voltearla</p>
 				</section>
 			</main>

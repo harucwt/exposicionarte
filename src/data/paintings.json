@@ -47,10 +47,13 @@
     "170": {
       "title": "Prashant Bhowmik",
       "artist": "Prashant Bhowmik",
-      "gradeSection": "4 y 4A",
+      "gradeSection": "4A",
       "image": "imagenes/Zona 3/Bhowmik 4.jpg",
-      "additionalImages": [
-        "imagenes/Zona 3/Prashant Bhowmik 4A.jpg"
+      "additionalArtworks": [
+        {
+          "image": "imagenes/Zona 3/Prashant Bhowmik 4A.jpg",
+          "gradeSection": "4A"
+        }
       ],
       "alt": "Pintura de Prashant Bhowmik"
     },
@@ -73,13 +76,19 @@
       "artist": "Cespedes",
       "gradeSection": "4B",
       "image": "imagenes/Zona 3/Cespedes 4B(1).jpg",
+      "additionalArtworks": [
+        {
+          "image": "imagenes/Zona 3/Cespedes 4B.jpg",
+          "gradeSection": "4B"
+        }
+      ],
       "alt": "Pintura de Cespedes"
     },
     "174": {
       "title": "Cespedes",
       "artist": "Cespedes",
       "gradeSection": "4B",
-      "image": "imagenes/Zona 3/Cespedes 4B.jpg",
+      "mergedInto": "173",
       "alt": "Pintura de Cespedes"
     },
     "175": {
@@ -87,13 +96,19 @@
       "artist": "Derek Caldrin",
       "gradeSection": "6B",
       "image": "imagenes/Zona 3/Derek Caldrin 6B 2.jpg",
+      "additionalArtworks": [
+        {
+          "image": "imagenes/Zona 3/Derek Caldrin 6B.jpg",
+          "gradeSection": "6B"
+        }
+      ],
       "alt": "Pintura de Derek Caldrin"
     },
     "176": {
       "title": "Derek Caldrin",
       "artist": "Derek Caldrin",
       "gradeSection": "6B",
-      "image": "imagenes/Zona 3/Derek Caldrin 6B.jpg",
+      "mergedInto": "175",
       "alt": "Pintura de Derek Caldrin"
     },
     "177": {
@@ -111,17 +126,23 @@
       "alt": "Pintura de Felipe Navacro"
     },
     "179": {
-      "title": "Fernandez",
-      "artist": "Fernandez",
+      "title": "Fernandez Trinidad",
+      "artist": "Fernandez Trinidad",
       "gradeSection": "5A",
       "image": "imagenes/Zona 3/Fernandez 5A.jpg",
-      "alt": "Pintura de Fernandez"
+      "additionalArtworks": [
+        {
+          "image": "imagenes/Zona 3/Fernandez Trinidad 6A.jpg",
+          "gradeSection": "6A"
+        }
+      ],
+      "alt": "Pintura de Fernandez Trinidad"
     },
     "180": {
       "title": "Fernandez Trinidad",
       "artist": "Fernandez Trinidad",
       "gradeSection": "6A",
-      "image": "imagenes/Zona 3/Fernandez Trinidad 6A.jpg",
+      "mergedInto": "179",
       "alt": "Pintura de Fernandez Trinidad"
     },
     "181": {
@@ -157,13 +178,19 @@
       "artist": "Josué",
       "gradeSection": "4B",
       "image": "imagenes/Zona 3/Josué 4B(1).jpg",
+      "additionalArtworks": [
+        {
+          "image": "imagenes/Zona 3/Josué 4B.jpg",
+          "gradeSection": "4B"
+        }
+      ],
       "alt": "Pintura de Josué"
     },
     "186": {
       "title": "Josué",
       "artist": "Josué",
       "gradeSection": "4B",
-      "image": "imagenes/Zona 3/Josué 4B.jpg",
+      "mergedInto": "185",
       "alt": "Pintura de Josué"
     },
     "187": {

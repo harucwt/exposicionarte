@@ -28,12 +28,14 @@ export async function generatePaintings() {
 			const override = data.overrides?.[id] ?? {};
 			const title = override.title || `Pintura ${id}`;
 			const image = override.image || null;
-			const additionalImages = override.additionalImages || [];
+			const additionalArtworks = override.additionalArtworks || [];
 			const subtitle = override.subtitle || collection.title;
 			const alt = override.alt || `Imagen provisional de ${title}`;
 
 			if ((image && !isValidImagePath(image)) ||
-				!Array.isArray(additionalImages) || additionalImages.some(path => !isValidImagePath(path))) {
+				!Array.isArray(additionalArtworks) || additionalArtworks.some(artwork =>
+					!artwork || !isValidImagePath(artwork.image) || typeof artwork.gradeSection !== 'string'
+				)) {
 				throw new Error(`Invalid image filename for painting ${id}`);
 			}
 
@@ -43,7 +45,7 @@ export async function generatePaintings() {
 				title,
 				...(override.artist ? { artist: override.artist } : {}),
 				...(override.gradeSection ? { gradeSection: override.gradeSection } : {}),
-				...(additionalImages.length ? { additionalImages } : {}),
+				...(additionalArtworks.length ? { additionalArtworks } : {}),
 				...(override.mergedInto ? { mergedInto: override.mergedInto } : {}),
 				subtitle,
 				alt,
