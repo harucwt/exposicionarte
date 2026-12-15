@@ -41,7 +41,7 @@ export async function generatePaintings() {
 
 			paintings.push({
 				id,
-				collectionId: collection.id,
+				collectionId: collection.paintingCollectionId || collection.id,
 				title,
 				...(override.artist ? { artist: override.artist } : {}),
 				...(override.gradeSection ? { gradeSection: override.gradeSection } : {}),

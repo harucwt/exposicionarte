@@ -40,14 +40,20 @@
       "title": "Zona 3",
       "description": "Pinturas de la zona 3 de la exposición.",
       "count": 24,
-      "accent": "#c4b5fd"
+      "accent": "#c4b5fd",
+      "hidden": true,
+      "paintingCollectionId": "arte-abstraccion",
+      "redirectTo": "arte-abstraccion"
     },
     {
       "id": "zona-1",
       "title": "Zona 1",
       "description": "Pinturas de la zona 1 de la exposición.",
       "count": 50,
-      "accent": "#fb923c"
+      "accent": "#fb923c",
+      "hidden": true,
+      "paintingCollectionId": "descubriendo-el-color",
+      "redirectTo": "descubriendo-el-color"
     }
   ],
   "overrides": {

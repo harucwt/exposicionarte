@@ -39,14 +39,20 @@ export const collections = [
     "title": "Zona 3",
     "description": "Pinturas de la zona 3 de la exposición.",
     "count": 24,
-    "accent": "#c4b5fd"
+    "accent": "#c4b5fd",
+    "hidden": true,
+    "paintingCollectionId": "arte-abstraccion",
+    "redirectTo": "arte-abstraccion"
   },
   {
     "id": "zona-1",
     "title": "Zona 1",
     "description": "Pinturas de la zona 1 de la exposición.",
     "count": 50,
-    "accent": "#fb923c"
+    "accent": "#fb923c",
+    "hidden": true,
+    "paintingCollectionId": "descubriendo-el-color",
+    "redirectTo": "descubriendo-el-color"
   }
 ];
 
@@ -1743,7 +1749,7 @@ export const paintings = [
   },
   {
     "id": "170",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Prashant Bhowmik",
     "artist": "Prashant Bhowmik",
     "gradeSection": "4A",
@@ -1761,7 +1767,7 @@ export const paintings = [
   },
   {
     "id": "171",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Cadiman",
     "artist": "Cadiman",
     "gradeSection": "6B",
@@ -1773,7 +1779,7 @@ export const paintings = [
   },
   {
     "id": "172",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Castameda",
     "artist": "Castameda",
     "gradeSection": "5A",
@@ -1785,7 +1791,7 @@ export const paintings = [
   },
   {
     "id": "173",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Cespedes",
     "artist": "Cespedes",
     "gradeSection": "4B",
@@ -1803,7 +1809,7 @@ export const paintings = [
   },
   {
     "id": "174",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Cespedes",
     "artist": "Cespedes",
     "gradeSection": "4B",
@@ -1816,7 +1822,7 @@ export const paintings = [
   },
   {
     "id": "175",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Derek Caldrin",
     "artist": "Derek Caldrin",
     "gradeSection": "6B",
@@ -1834,7 +1840,7 @@ export const paintings = [
   },
   {
     "id": "176",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Derek Caldrin",
     "artist": "Derek Caldrin",
     "gradeSection": "6B",
@@ -1847,7 +1853,7 @@ export const paintings = [
   },
   {
     "id": "177",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Ethan Pilantara",
     "artist": "Ethan Pilantara",
     "gradeSection": "4A",
@@ -1859,7 +1865,7 @@ export const paintings = [
   },
   {
     "id": "178",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Felipe Navacro",
     "artist": "Felipe Navacro",
     "gradeSection": "4B",
@@ -1871,7 +1877,7 @@ export const paintings = [
   },
   {
     "id": "179",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Fernandez Trinidad",
     "artist": "Fernandez Trinidad",
     "gradeSection": "5A",
@@ -1889,7 +1895,7 @@ export const paintings = [
   },
   {
     "id": "180",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Fernandez Trinidad",
     "artist": "Fernandez Trinidad",
     "gradeSection": "6A",
@@ -1902,7 +1908,7 @@ export const paintings = [
   },
   {
     "id": "181",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Ferrer",
     "artist": "Ferrer",
     "gradeSection": "4B",
@@ -1914,7 +1920,7 @@ export const paintings = [
   },
   {
     "id": "182",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Guadalupe",
     "artist": "Guadalupe",
     "gradeSection": "6A",
@@ -1926,7 +1932,7 @@ export const paintings = [
   },
   {
     "id": "183",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Hernandez Liano",
     "artist": "Hernandez Liano",
     "gradeSection": "4B",
@@ -1938,7 +1944,7 @@ export const paintings = [
   },
   {
     "id": "184",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Hiroshi",
     "artist": "Hiroshi",
     "gradeSection": "4B",
@@ -1950,7 +1956,7 @@ export const paintings = [
   },
   {
     "id": "185",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Josué",
     "artist": "Josué",
     "gradeSection": "4B",
@@ -1968,7 +1974,7 @@ export const paintings = [
   },
   {
     "id": "186",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Josué",
     "artist": "Josué",
     "gradeSection": "4B",
@@ -1981,7 +1987,7 @@ export const paintings = [
   },
   {
     "id": "187",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Linares",
     "artist": "Linares",
     "gradeSection": "3B",
@@ -1993,7 +1999,7 @@ export const paintings = [
   },
   {
     "id": "188",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Meza",
     "artist": "Meza",
     "gradeSection": "5A",
@@ -2005,7 +2011,7 @@ export const paintings = [
   },
   {
     "id": "189",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Moalí",
     "artist": "Moalí",
     "gradeSection": "6B",
@@ -2017,7 +2023,7 @@ export const paintings = [
   },
   {
     "id": "190",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Paucar",
     "artist": "Paucar",
     "gradeSection": "5B",
@@ -2029,7 +2035,7 @@ export const paintings = [
   },
   {
     "id": "191",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Piza",
     "artist": "Piza",
     "gradeSection": "6B",
@@ -2041,7 +2047,7 @@ export const paintings = [
   },
   {
     "id": "192",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Prashant Bhowmik",
     "artist": "Prashant Bhowmik",
     "gradeSection": "4A",
@@ -2054,7 +2060,7 @@ export const paintings = [
   },
   {
     "id": "193",
-    "collectionId": "zona-3",
+    "collectionId": "arte-abstraccion",
     "title": "Sin nombre",
     "artist": "Sin nombre",
     "subtitle": "Zona 3",
@@ -2065,7 +2071,7 @@ export const paintings = [
   },
   {
     "id": "194",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Nicola Acosta",
     "artist": "Nicola Acosta",
     "gradeSection": "5A",
@@ -2087,7 +2093,7 @@ export const paintings = [
   },
   {
     "id": "195",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Nicola Acosta",
     "artist": "Nicola Acosta",
     "gradeSection": "5A",
@@ -2100,7 +2106,7 @@ export const paintings = [
   },
   {
     "id": "196",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Alejandro Sulico",
     "artist": "Alejandro Sulico",
     "gradeSection": "4A",
@@ -2112,7 +2118,7 @@ export const paintings = [
   },
   {
     "id": "197",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Cara",
     "artist": "Cara",
     "gradeSection": "5B",
@@ -2124,7 +2130,7 @@ export const paintings = [
   },
   {
     "id": "198",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Carrillo",
     "artist": "Carrillo",
     "gradeSection": "6A",
@@ -2142,7 +2148,7 @@ export const paintings = [
   },
   {
     "id": "199",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Carrillo",
     "artist": "Carrillo",
     "gradeSection": "6A",
@@ -2155,7 +2161,7 @@ export const paintings = [
   },
   {
     "id": "200",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Caxlimas",
     "artist": "Caxlimas",
     "gradeSection": "6B",
@@ -2167,7 +2173,7 @@ export const paintings = [
   },
   {
     "id": "201",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Cespedes",
     "artist": "Cespedes",
     "gradeSection": "4B",
@@ -2189,7 +2195,7 @@ export const paintings = [
   },
   {
     "id": "202",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Cespedes",
     "artist": "Cespedes",
     "gradeSection": "4B",
@@ -2202,7 +2208,7 @@ export const paintings = [
   },
   {
     "id": "203",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Cespedes",
     "artist": "Cespedes",
     "gradeSection": "4B",
@@ -2215,7 +2221,7 @@ export const paintings = [
   },
   {
     "id": "204",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Collantes",
     "artist": "Collantes",
     "gradeSection": "5B",
@@ -2227,7 +2233,7 @@ export const paintings = [
   },
   {
     "id": "205",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Cueva",
     "artist": "Cueva",
     "gradeSection": "5B",
@@ -2239,7 +2245,7 @@ export const paintings = [
   },
   {
     "id": "206",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Davila",
     "artist": "Davila",
     "gradeSection": "5B",
@@ -2251,7 +2257,7 @@ export const paintings = [
   },
   {
     "id": "207",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Derek Caldrin",
     "artist": "Derek Caldrin",
     "gradeSection": "6B",
@@ -2269,7 +2275,7 @@ export const paintings = [
   },
   {
     "id": "208",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Derek Caldrin",
     "artist": "Derek Caldrin",
     "gradeSection": "6B",
@@ -2282,7 +2288,7 @@ export const paintings = [
   },
   {
     "id": "209",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Deza",
     "artist": "Deza",
     "gradeSection": "6B",
@@ -2308,7 +2314,7 @@ export const paintings = [
   },
   {
     "id": "210",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Deza",
     "artist": "Deza",
     "gradeSection": "6B",
@@ -2321,7 +2327,7 @@ export const paintings = [
   },
   {
     "id": "211",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Deza",
     "artist": "Deza",
     "gradeSection": "6B",
@@ -2334,7 +2340,7 @@ export const paintings = [
   },
   {
     "id": "212",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Deza",
     "artist": "Deza",
     "gradeSection": "6B",
@@ -2347,7 +2353,7 @@ export const paintings = [
   },
   {
     "id": "213",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Matheuss Echegaray P.",
     "artist": "Matheuss Echegaray P.",
     "gradeSection": "6B",
@@ -2365,7 +2371,7 @@ export const paintings = [
   },
   {
     "id": "214",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Fausto Zavaleta",
     "artist": "Fausto Zavaleta",
     "subtitle": "Zona 1",
@@ -2376,7 +2382,7 @@ export const paintings = [
   },
   {
     "id": "215",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Fernandez Trinidad",
     "artist": "Fernandez Trinidad",
     "gradeSection": "6A",
@@ -2388,7 +2394,7 @@ export const paintings = [
   },
   {
     "id": "216",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Guadalupe",
     "artist": "Guadalupe",
     "gradeSection": "6A",
@@ -2406,7 +2412,7 @@ export const paintings = [
   },
   {
     "id": "217",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Guadalupe",
     "artist": "Guadalupe",
     "gradeSection": "6A",
@@ -2419,7 +2425,7 @@ export const paintings = [
   },
   {
     "id": "218",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Hiroshi",
     "artist": "Hiroshi",
     "gradeSection": "4B",
@@ -2441,7 +2447,7 @@ export const paintings = [
   },
   {
     "id": "219",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Hiroshi",
     "artist": "Hiroshi",
     "gradeSection": "4B",
@@ -2454,7 +2460,7 @@ export const paintings = [
   },
   {
     "id": "220",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Hiroshi",
     "artist": "Hiroshi",
     "gradeSection": "4B",
@@ -2467,7 +2473,7 @@ export const paintings = [
   },
   {
     "id": "221",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Huallpa",
     "artist": "Huallpa",
     "gradeSection": "5B",
@@ -2485,7 +2491,7 @@ export const paintings = [
   },
   {
     "id": "222",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Huallpa",
     "artist": "Huallpa",
     "gradeSection": "5B",
@@ -2498,7 +2504,7 @@ export const paintings = [
   },
   {
     "id": "223",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "José Ignacio",
     "artist": "José Ignacio",
     "gradeSection": "5A",
@@ -2510,7 +2516,7 @@ export const paintings = [
   },
   {
     "id": "224",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Josué",
     "artist": "Josué",
     "gradeSection": "4B",
@@ -2532,7 +2538,7 @@ export const paintings = [
   },
   {
     "id": "225",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Josué",
     "artist": "Josué",
     "gradeSection": "4B",
@@ -2545,7 +2551,7 @@ export const paintings = [
   },
   {
     "id": "226",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Josué",
     "artist": "Josué",
     "gradeSection": "4B",
@@ -2558,7 +2564,7 @@ export const paintings = [
   },
   {
     "id": "227",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Lucas Torres",
     "artist": "Lucas Torres",
     "gradeSection": "4B",
@@ -2570,7 +2576,7 @@ export const paintings = [
   },
   {
     "id": "228",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Marcelo Mendoza",
     "artist": "Marcelo Mendoza",
     "gradeSection": "5B",
@@ -2582,7 +2588,7 @@ export const paintings = [
   },
   {
     "id": "229",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Matheuss Echegaray P.",
     "artist": "Matheuss Echegaray P.",
     "gradeSection": "6B",
@@ -2595,7 +2601,7 @@ export const paintings = [
   },
   {
     "id": "230",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Moalí",
     "artist": "Moalí",
     "gradeSection": "6B",
@@ -2613,7 +2619,7 @@ export const paintings = [
   },
   {
     "id": "231",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Moalí",
     "artist": "Moalí",
     "gradeSection": "6B",
@@ -2626,7 +2632,7 @@ export const paintings = [
   },
   {
     "id": "232",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Moreno",
     "artist": "Moreno",
     "gradeSection": "5A",
@@ -2638,7 +2644,7 @@ export const paintings = [
   },
   {
     "id": "233",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Nicola Acosta",
     "artist": "Nicola Acosta",
     "gradeSection": "4A",
@@ -2651,7 +2657,7 @@ export const paintings = [
   },
   {
     "id": "234",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Pablo",
     "artist": "Pablo",
     "gradeSection": "6B",
@@ -2663,7 +2669,7 @@ export const paintings = [
   },
   {
     "id": "235",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Pachas",
     "artist": "Pachas",
     "gradeSection": "5A",
@@ -2675,7 +2681,7 @@ export const paintings = [
   },
   {
     "id": "236",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Pedro Barrientos",
     "artist": "Pedro Barrientos",
     "gradeSection": "6A",
@@ -2687,7 +2693,7 @@ export const paintings = [
   },
   {
     "id": "237",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Pedro Fernandez",
     "artist": "Pedro Fernandez",
     "gradeSection": "4A",
@@ -2699,7 +2705,7 @@ export const paintings = [
   },
   {
     "id": "238",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Pedro Sotelo",
     "artist": "Pedro Sotelo",
     "gradeSection": "6B",
@@ -2711,7 +2717,7 @@ export const paintings = [
   },
   {
     "id": "239",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Rinas",
     "artist": "Rinas",
     "gradeSection": "5A",
@@ -2723,7 +2729,7 @@ export const paintings = [
   },
   {
     "id": "240",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Rubio",
     "artist": "Rubio",
     "gradeSection": "6B",
@@ -2735,7 +2741,7 @@ export const paintings = [
   },
   {
     "id": "241",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Salvador Ramírez",
     "artist": "Salvador Ramírez",
     "gradeSection": "6B",
@@ -2747,7 +2753,7 @@ export const paintings = [
   },
   {
     "id": "242",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Sotelo",
     "artist": "Sotelo",
     "gradeSection": "5A",
@@ -2765,7 +2771,7 @@ export const paintings = [
   },
   {
     "id": "243",
-    "collectionId": "zona-1",
+    "collectionId": "descubriendo-el-color",
     "title": "Sotelo",
     "artist": "Sotelo",
     "gradeSection": "5A",

@@ -11,16 +11,24 @@ const navigationItems = [
 	{ label: 'Créditos', href: '#creditos' }
 ];
 
-const categoryItems = collections.map((collection, index) => ({
-	id: collection.id,
-	src: `./categorias/${String(index + 1).padStart(2, '0')}.svg`,
-	alt: `Categoría ${collection.title}`,
-	title: collection.title,
-	subtitle: `${paintings.filter(painting =>
-		painting.collectionId === collection.id && !painting.mergedInto
-	).length} obras`,
-	href: `./categorias/${collection.id}.html`
-}));
+const categoryItems = collections
+	.filter(collection => !collection.hidden)
+	.map((collection, index) => {
+		const collectionItems = paintings.filter(painting =>
+			painting.collectionId === collection.id && !painting.mergedInto
+		);
+		const illustratedItems = collectionItems.filter(painting => painting.image);
+		const visibleItems = illustratedItems.length ? illustratedItems : collectionItems;
+
+		return {
+			id: collection.id,
+			src: `./categorias/${String(index + 1).padStart(2, '0')}.svg`,
+			alt: `Categoría ${collection.title}`,
+			title: collection.title,
+			subtitle: `${visibleItems.length} obras`,
+			href: `./categorias/${collection.id}.html`
+		};
+	});
 
 function App() {
 	const [activeHref, setActiveHref] = useState('#home');

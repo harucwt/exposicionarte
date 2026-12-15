@@ -59,13 +59,45 @@ ${cards}
 `;
 }
 
+function redirectPageTemplate(collection) {
+	const title = escapeHtml(collection.title);
+	const target = `./${collection.redirectTo}.html`;
+	return `<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+	<meta http-equiv="refresh" content="0; url=${target}">
+	<meta name="theme-color" content="#090711">
+	<title>${title} | Exposición de Arte</title>
+</head>
+<body>
+	<p>Esta zona está incluida en <a href="${target}">${escapeHtml(collection.redirectTo)}</a>.</p>
+	<script>window.location.replace(${JSON.stringify(target)});</script>
+</body>
+</html>
+`;
+}
+
 export async function generateCategoryPages(paintings, collections) {
 	await mkdir(pagesDirectory, { recursive: true });
 
 	for (const collection of collections) {
-		const items = paintings.filter(painting =>
+		if (collection.redirectTo) {
+			await writeFile(
+				resolve(pagesDirectory, `${collection.id}.html`),
+				redirectPageTemplate(collection),
+				'utf8'
+			);
+			continue;
+		}
+		if (collection.hidden) continue;
+
+		const collectionItems = paintings.filter(painting =>
 			painting.collectionId === collection.id && !painting.mergedInto
 		);
+		const illustratedItems = collectionItems.filter(painting => painting.image);
+		const items = illustratedItems.length ? illustratedItems : collectionItems;
 		await writeFile(
 			resolve(pagesDirectory, `${collection.id}.html`),
 			pageTemplate(collection, items),
