@@ -8,7 +8,6 @@ import './main.css';
 
 const navigationItems = [
 	{ label: 'Home', href: '#home' },
-	{ label: 'Mapa', href: '#mapa' },
 	{ label: 'Créditos', href: '#creditos' }
 ];
 
@@ -82,17 +81,6 @@ function App() {
 						onSelect={(_index, item) => {
 							window.location.href = item.href;
 						}}
-					/>
-				</section>
-
-				<section id="mapa" className="map-section" aria-labelledby="map-title">
-					<h2 id="map-title" className="visually-hidden">
-						Mapa de la exposición
-					</h2>
-					<img
-						className="map-section__image"
-						src="./pinturas/plano-referencia.png"
-						alt="Plano de referencia del recorrido de la exposición"
 					/>
 				</section>
 

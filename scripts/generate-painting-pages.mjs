@@ -87,7 +87,9 @@ export async function generatePaintingPages(paintings) {
 			throw new Error(`Invalid or duplicate painting ID: ${painting.id}`);
 		}
 		const image = painting.image || 'placeholder.svg';
-		if (!/^[\w.-]+$/.test(image)) {
+		if (!image.split('/').every(segment =>
+			segment && segment !== '.' && segment !== '..' && !/[\\\0-\x1f]/.test(segment)
+		)) {
 			throw new Error(`Invalid image filename for painting ${painting.id}`);
 		}
 		seenIds.add(painting.id);

@@ -38,13 +38,12 @@ function PaintingDetail() {
 						back={
 							<div className="painting-card-back">
 								<p className="card-eyebrow">Ficha técnica</p>
-								<h2>{painting.title}</h2>
 								<dl className="painting-facts">
-									<div><dt>Artista</dt><dd>Por definir</dd></div>
-									<div><dt>Fecha</dt><dd>Por definir</dd></div>
-									<div><dt>Técnica</dt><dd>Por definir</dd></div>
+									<div><dt>Artista</dt><dd>{painting.artist || 'Por definir'}</dd></div>
+									{painting.gradeSection && (
+										<div><dt>Grado y sección</dt><dd>{painting.gradeSection}</dd></div>
+									)}
 								</dl>
-								<p className="painting-card-note">La información de esta obra se añadirá más adelante.</p>
 							</div>
 						}
 						axis="y"
@@ -68,21 +67,6 @@ function PaintingDetail() {
 						shadowOpacity={0.48}
 					/>
 					<p className="card-hint">Haz clic o arrastra la tarjeta para voltearla</p>
-				</section>
-
-				<section className="painting-map" aria-labelledby="painting-map-title">
-					<header className="map-heading">
-						<p className="card-eyebrow">Localización</p>
-						<h2 id="painting-map-title">Ubicación en la exposición</h2>
-						<p>Plano de referencia; la ubicación de esta obra está por definir.</p>
-					</header>
-					<figure className="map-figure">
-						<img
-							src="./plano-referencia.png"
-							alt="Plano de demostración de la exposición con entrada, salida y nueve zonas numeradas."
-						/>
-						<figcaption>Imagen provisional. Se reemplazará por el plano definitivo de la exposición.</figcaption>
-					</figure>
 				</section>
 			</main>
 		</>

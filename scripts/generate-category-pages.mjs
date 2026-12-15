@@ -1,7 +1,6 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { collections } from '../src/paintings.js';
 
 const projectRoot = fileURLToPath(new URL('../', import.meta.url));
 const pagesDirectory = resolve(projectRoot, 'categorias');
@@ -60,7 +59,7 @@ ${cards}
 `;
 }
 
-export async function generateCategoryPages(paintings) {
+export async function generateCategoryPages(paintings, collections) {
 	await mkdir(pagesDirectory, { recursive: true });
 
 	for (const collection of collections) {

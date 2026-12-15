@@ -27,7 +27,9 @@ export async function generatePaintings() {
 			const subtitle = override.subtitle || collection.title;
 			const alt = override.alt || `Imagen provisional de ${title}`;
 
-			if (image && !/^[\w.-]+$/.test(image)) {
+			if (image && !image.split('/').every(segment =>
+				segment && segment !== '.' && segment !== '..' && !/[\\\0-\x1f]/.test(segment)
+			)) {
 				throw new Error(`Invalid image filename for painting ${id}`);
 			}
 
@@ -35,6 +37,8 @@ export async function generatePaintings() {
 				id,
 				collectionId: collection.id,
 				title,
+				...(override.artist ? { artist: override.artist } : {}),
+				...(override.gradeSection ? { gradeSection: override.gradeSection } : {}),
 				subtitle,
 				alt,
 				image,
@@ -48,6 +52,7 @@ export async function generatePaintings() {
 
 	await writeFile(outputPath, output, 'utf8');
 	console.log(`Generated ${paintings.length} paintings across ${data.collections.length} collections.`);
+	return { collections: data.collections, paintings };
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

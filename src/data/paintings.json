@@ -34,7 +34,182 @@
       "description": "Selección vinculada al proceso creativo, la investigación y el programa IB.",
       "count": 30,
       "accent": "#93c5fd"
+    },
+    {
+      "id": "zona-3",
+      "title": "Zona 3",
+      "description": "Pinturas de la zona 3 de la exposición.",
+      "count": 24,
+      "accent": "#c4b5fd"
     }
   ],
-  "overrides": {}
+  "overrides": {
+    "170": {
+      "title": "Bhowmik",
+      "artist": "Bhowmik",
+      "gradeSection": "4",
+      "image": "imagenes/Zona 3/Bhowmik 4.jpg",
+      "alt": "Pintura de Bhowmik"
+    },
+    "171": {
+      "title": "Cadiman",
+      "artist": "Cadiman",
+      "gradeSection": "6B",
+      "image": "imagenes/Zona 3/Cadiman 6B.jpg",
+      "alt": "Pintura de Cadiman"
+    },
+    "172": {
+      "title": "Castameda",
+      "artist": "Castameda",
+      "gradeSection": "5A",
+      "image": "imagenes/Zona 3/Castameda 5A.jpg",
+      "alt": "Pintura de Castameda"
+    },
+    "173": {
+      "title": "Cespedes",
+      "artist": "Cespedes",
+      "gradeSection": "4B",
+      "image": "imagenes/Zona 3/Cespedes 4B(1).jpg",
+      "alt": "Pintura de Cespedes"
+    },
+    "174": {
+      "title": "Cespedes",
+      "artist": "Cespedes",
+      "gradeSection": "4B",
+      "image": "imagenes/Zona 3/Cespedes 4B.jpg",
+      "alt": "Pintura de Cespedes"
+    },
+    "175": {
+      "title": "Derek Caldrin",
+      "artist": "Derek Caldrin",
+      "gradeSection": "6B",
+      "image": "imagenes/Zona 3/Derek Caldrin 6B 2.jpg",
+      "alt": "Pintura de Derek Caldrin"
+    },
+    "176": {
+      "title": "Derek Caldrin",
+      "artist": "Derek Caldrin",
+      "gradeSection": "6B",
+      "image": "imagenes/Zona 3/Derek Caldrin 6B.jpg",
+      "alt": "Pintura de Derek Caldrin"
+    },
+    "177": {
+      "title": "Ethan Pilantara",
+      "artist": "Ethan Pilantara",
+      "gradeSection": "4A",
+      "image": "imagenes/Zona 3/Ethan Pilantara 4A.jpg",
+      "alt": "Pintura de Ethan Pilantara"
+    },
+    "178": {
+      "title": "Felipe Navacro",
+      "artist": "Felipe Navacro",
+      "gradeSection": "4B",
+      "image": "imagenes/Zona 3/Felipe Navacro 4B.jpg",
+      "alt": "Pintura de Felipe Navacro"
+    },
+    "179": {
+      "title": "Fernandez",
+      "artist": "Fernandez",
+      "gradeSection": "5A",
+      "image": "imagenes/Zona 3/Fernandez 5A.jpg",
+      "alt": "Pintura de Fernandez"
+    },
+    "180": {
+      "title": "Fernandez Trinidad",
+      "artist": "Fernandez Trinidad",
+      "gradeSection": "6A",
+      "image": "imagenes/Zona 3/Fernandez Trinidad 6A.jpg",
+      "alt": "Pintura de Fernandez Trinidad"
+    },
+    "181": {
+      "title": "Ferrer",
+      "artist": "Ferrer",
+      "gradeSection": "4B",
+      "image": "imagenes/Zona 3/Ferrer 4B.jpg",
+      "alt": "Pintura de Ferrer"
+    },
+    "182": {
+      "title": "Guadalupe",
+      "artist": "Guadalupe",
+      "gradeSection": "6A",
+      "image": "imagenes/Zona 3/Guadalupe 6A.jpg",
+      "alt": "Pintura de Guadalupe"
+    },
+    "183": {
+      "title": "Hernandez Liano",
+      "artist": "Hernandez Liano",
+      "gradeSection": "4B",
+      "image": "imagenes/Zona 3/Hernandez Liano 4B.jpg",
+      "alt": "Pintura de Hernandez Liano"
+    },
+    "184": {
+      "title": "Hiroshi",
+      "artist": "Hiroshi",
+      "gradeSection": "4B",
+      "image": "imagenes/Zona 3/Hiroshi 4B.jpg",
+      "alt": "Pintura de Hiroshi"
+    },
+    "185": {
+      "title": "Josué",
+      "artist": "Josué",
+      "gradeSection": "4B",
+      "image": "imagenes/Zona 3/Josué 4B(1).jpg",
+      "alt": "Pintura de Josué"
+    },
+    "186": {
+      "title": "Josué",
+      "artist": "Josué",
+      "gradeSection": "4B",
+      "image": "imagenes/Zona 3/Josué 4B.jpg",
+      "alt": "Pintura de Josué"
+    },
+    "187": {
+      "title": "Linares",
+      "artist": "Linares",
+      "gradeSection": "3B",
+      "image": "imagenes/Zona 3/Linares 3B.jpg",
+      "alt": "Pintura de Linares"
+    },
+    "188": {
+      "title": "Meza",
+      "artist": "Meza",
+      "gradeSection": "5A",
+      "image": "imagenes/Zona 3/Meza 5A.jpg",
+      "alt": "Pintura de Meza"
+    },
+    "189": {
+      "title": "Moalí",
+      "artist": "Moalí",
+      "gradeSection": "6B",
+      "image": "imagenes/Zona 3/Moalí 6B.jpg",
+      "alt": "Pintura de Moalí"
+    },
+    "190": {
+      "title": "Paucar",
+      "artist": "Paucar",
+      "gradeSection": "5B",
+      "image": "imagenes/Zona 3/Paucar 5B.jpg",
+      "alt": "Pintura de Paucar"
+    },
+    "191": {
+      "title": "Piza",
+      "artist": "Piza",
+      "gradeSection": "6B",
+      "image": "imagenes/Zona 3/Piza 6B.jpg",
+      "alt": "Pintura de Piza"
+    },
+    "192": {
+      "title": "Prashant Bhowmik",
+      "artist": "Prashant Bhowmik",
+      "gradeSection": "4A",
+      "image": "imagenes/Zona 3/Prashant Bhowmik 4A.jpg",
+      "alt": "Pintura de Prashant Bhowmik"
+    },
+    "193": {
+      "title": "Sin nombre",
+      "artist": "Sin nombre",
+      "image": "imagenes/Zona 3/Sin nombre .jpg",
+      "alt": "Pintura sin nombre"
+    }
+  }
 }
