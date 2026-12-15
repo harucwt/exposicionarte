@@ -40,6 +40,13 @@ export const collections = [
     "description": "Pinturas de la zona 3 de la exposición.",
     "count": 24,
     "accent": "#c4b5fd"
+  },
+  {
+    "id": "zona-1",
+    "title": "Zona 1",
+    "description": "Pinturas de la zona 1 de la exposición.",
+    "count": 50,
+    "accent": "#fb923c"
   }
 ];
 
@@ -2055,6 +2062,719 @@ export const paintings = [
     "image": "imagenes/Zona 3/Sin nombre .jpg",
     "src": "./pinturas/imagenes/Zona 3/Sin nombre .jpg",
     "href": "./pinturas/193.html"
+  },
+  {
+    "id": "194",
+    "collectionId": "zona-1",
+    "title": "Nicola Acosta",
+    "artist": "Nicola Acosta",
+    "gradeSection": "5A",
+    "additionalArtworks": [
+      {
+        "image": "imagenes/Zona 1/Acosta 5A.jpg",
+        "gradeSection": "5A"
+      },
+      {
+        "image": "imagenes/Zona 1/Nicola Acosta 4A.jpg",
+        "gradeSection": "4A"
+      }
+    ],
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Nicola Acosta",
+    "image": "imagenes/Zona 1/Acosta 5A 2.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Acosta 5A 2.jpg",
+    "href": "./pinturas/194.html"
+  },
+  {
+    "id": "195",
+    "collectionId": "zona-1",
+    "title": "Nicola Acosta",
+    "artist": "Nicola Acosta",
+    "gradeSection": "5A",
+    "mergedInto": "194",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Nicola Acosta",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
+    "href": "./pinturas/195.html"
+  },
+  {
+    "id": "196",
+    "collectionId": "zona-1",
+    "title": "Alejandro Sulico",
+    "artist": "Alejandro Sulico",
+    "gradeSection": "4A",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Alejandro Sulico",
+    "image": "imagenes/Zona 1/Alejandro Sulico 4A.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Alejandro Sulico 4A.jpg",
+    "href": "./pinturas/196.html"
+  },
+  {
+    "id": "197",
+    "collectionId": "zona-1",
+    "title": "Cara",
+    "artist": "Cara",
+    "gradeSection": "5B",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Cara",
+    "image": "imagenes/Zona 1/Cara 5B.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Cara 5B.jpg",
+    "href": "./pinturas/197.html"
+  },
+  {
+    "id": "198",
+    "collectionId": "zona-1",
+    "title": "Carrillo",
+    "artist": "Carrillo",
+    "gradeSection": "6A",
+    "additionalArtworks": [
+      {
+        "image": "imagenes/Zona 1/Carrillo 6A.jpg",
+        "gradeSection": "6A"
+      }
+    ],
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Carrillo",
+    "image": "imagenes/Zona 1/Carrillo 6A 2.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Carrillo 6A 2.jpg",
+    "href": "./pinturas/198.html"
+  },
+  {
+    "id": "199",
+    "collectionId": "zona-1",
+    "title": "Carrillo",
+    "artist": "Carrillo",
+    "gradeSection": "6A",
+    "mergedInto": "198",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Carrillo",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
+    "href": "./pinturas/199.html"
+  },
+  {
+    "id": "200",
+    "collectionId": "zona-1",
+    "title": "Caxlimas",
+    "artist": "Caxlimas",
+    "gradeSection": "6B",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Caxlimas",
+    "image": "imagenes/Zona 1/Caxlimas 6B.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Caxlimas 6B.jpg",
+    "href": "./pinturas/200.html"
+  },
+  {
+    "id": "201",
+    "collectionId": "zona-1",
+    "title": "Cespedes",
+    "artist": "Cespedes",
+    "gradeSection": "4B",
+    "additionalArtworks": [
+      {
+        "image": "imagenes/Zona 1/Cespedes 4B 3.jpg",
+        "gradeSection": "4B"
+      },
+      {
+        "image": "imagenes/Zona 1/Cespedes 4B.jpg",
+        "gradeSection": "4B"
+      }
+    ],
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Cespedes",
+    "image": "imagenes/Zona 1/Cespedes 4B 2.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Cespedes 4B 2.jpg",
+    "href": "./pinturas/201.html"
+  },
+  {
+    "id": "202",
+    "collectionId": "zona-1",
+    "title": "Cespedes",
+    "artist": "Cespedes",
+    "gradeSection": "4B",
+    "mergedInto": "201",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Cespedes",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
+    "href": "./pinturas/202.html"
+  },
+  {
+    "id": "203",
+    "collectionId": "zona-1",
+    "title": "Cespedes",
+    "artist": "Cespedes",
+    "gradeSection": "4B",
+    "mergedInto": "201",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Cespedes",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
+    "href": "./pinturas/203.html"
+  },
+  {
+    "id": "204",
+    "collectionId": "zona-1",
+    "title": "Collantes",
+    "artist": "Collantes",
+    "gradeSection": "5B",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Collantes",
+    "image": "imagenes/Zona 1/Collantes 5B.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Collantes 5B.jpg",
+    "href": "./pinturas/204.html"
+  },
+  {
+    "id": "205",
+    "collectionId": "zona-1",
+    "title": "Cueva",
+    "artist": "Cueva",
+    "gradeSection": "5B",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Cueva",
+    "image": "imagenes/Zona 1/Cueva 5B.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Cueva 5B.jpg",
+    "href": "./pinturas/205.html"
+  },
+  {
+    "id": "206",
+    "collectionId": "zona-1",
+    "title": "Davila",
+    "artist": "Davila",
+    "gradeSection": "5B",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Davila",
+    "image": "imagenes/Zona 1/Davila 5B.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Davila 5B.jpg",
+    "href": "./pinturas/206.html"
+  },
+  {
+    "id": "207",
+    "collectionId": "zona-1",
+    "title": "Derek Caldrin",
+    "artist": "Derek Caldrin",
+    "gradeSection": "6B",
+    "additionalArtworks": [
+      {
+        "image": "imagenes/Zona 1/Derek Caldrin 6B 2.jpg",
+        "gradeSection": "6B"
+      }
+    ],
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Derek Caldrin",
+    "image": "imagenes/Zona 1/Derek Calderon 6B.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Derek Calderon 6B.jpg",
+    "href": "./pinturas/207.html"
+  },
+  {
+    "id": "208",
+    "collectionId": "zona-1",
+    "title": "Derek Caldrin",
+    "artist": "Derek Caldrin",
+    "gradeSection": "6B",
+    "mergedInto": "207",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Derek Caldrin",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
+    "href": "./pinturas/208.html"
+  },
+  {
+    "id": "209",
+    "collectionId": "zona-1",
+    "title": "Deza",
+    "artist": "Deza",
+    "gradeSection": "6B",
+    "additionalArtworks": [
+      {
+        "image": "imagenes/Zona 1/Deza 6B 3.jpg",
+        "gradeSection": "6B"
+      },
+      {
+        "image": "imagenes/Zona 1/Deza 6B 4.png",
+        "gradeSection": "6B"
+      },
+      {
+        "image": "imagenes/Zona 1/Deza 6B.jpg",
+        "gradeSection": "6B"
+      }
+    ],
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Deza",
+    "image": "imagenes/Zona 1/Deza 6B 2.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Deza 6B 2.jpg",
+    "href": "./pinturas/209.html"
+  },
+  {
+    "id": "210",
+    "collectionId": "zona-1",
+    "title": "Deza",
+    "artist": "Deza",
+    "gradeSection": "6B",
+    "mergedInto": "209",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Deza",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
+    "href": "./pinturas/210.html"
+  },
+  {
+    "id": "211",
+    "collectionId": "zona-1",
+    "title": "Deza",
+    "artist": "Deza",
+    "gradeSection": "6B",
+    "mergedInto": "209",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Deza",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
+    "href": "./pinturas/211.html"
+  },
+  {
+    "id": "212",
+    "collectionId": "zona-1",
+    "title": "Deza",
+    "artist": "Deza",
+    "gradeSection": "6B",
+    "mergedInto": "209",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Deza",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
+    "href": "./pinturas/212.html"
+  },
+  {
+    "id": "213",
+    "collectionId": "zona-1",
+    "title": "Matheuss Echegaray P.",
+    "artist": "Matheuss Echegaray P.",
+    "gradeSection": "6B",
+    "additionalArtworks": [
+      {
+        "image": "imagenes/Zona 1/Matheuss Echegaray P. 6B .jpg",
+        "gradeSection": "6B"
+      }
+    ],
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Matheuss Echegaray P.",
+    "image": "imagenes/Zona 1/Eche Garay 6B.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Eche Garay 6B.jpg",
+    "href": "./pinturas/213.html"
+  },
+  {
+    "id": "214",
+    "collectionId": "zona-1",
+    "title": "Fausto Zavaleta",
+    "artist": "Fausto Zavaleta",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Fausto Zavaleta",
+    "image": "imagenes/Zona 1/Fausto Zavaleta.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Fausto Zavaleta.jpg",
+    "href": "./pinturas/214.html"
+  },
+  {
+    "id": "215",
+    "collectionId": "zona-1",
+    "title": "Fernandez Trinidad",
+    "artist": "Fernandez Trinidad",
+    "gradeSection": "6A",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Fernandez Trinidad",
+    "image": "imagenes/Zona 1/Fernandez Trinidad 6A.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Fernandez Trinidad 6A.jpg",
+    "href": "./pinturas/215.html"
+  },
+  {
+    "id": "216",
+    "collectionId": "zona-1",
+    "title": "Guadalupe",
+    "artist": "Guadalupe",
+    "gradeSection": "6A",
+    "additionalArtworks": [
+      {
+        "image": "imagenes/Zona 1/Guadalupe 6A.jpg",
+        "gradeSection": "6A"
+      }
+    ],
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Guadalupe",
+    "image": "imagenes/Zona 1/Guadalupe 6A(1).jpg",
+    "src": "./pinturas/imagenes/Zona 1/Guadalupe 6A(1).jpg",
+    "href": "./pinturas/216.html"
+  },
+  {
+    "id": "217",
+    "collectionId": "zona-1",
+    "title": "Guadalupe",
+    "artist": "Guadalupe",
+    "gradeSection": "6A",
+    "mergedInto": "216",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Guadalupe",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
+    "href": "./pinturas/217.html"
+  },
+  {
+    "id": "218",
+    "collectionId": "zona-1",
+    "title": "Hiroshi",
+    "artist": "Hiroshi",
+    "gradeSection": "4B",
+    "additionalArtworks": [
+      {
+        "image": "imagenes/Zona 1/Hiroshi 4B 3.jpg",
+        "gradeSection": "4B"
+      },
+      {
+        "image": "imagenes/Zona 1/Hiroshi 4B.jpg",
+        "gradeSection": "4B"
+      }
+    ],
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Hiroshi",
+    "image": "imagenes/Zona 1/Hiroshi 4B 2.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Hiroshi 4B 2.jpg",
+    "href": "./pinturas/218.html"
+  },
+  {
+    "id": "219",
+    "collectionId": "zona-1",
+    "title": "Hiroshi",
+    "artist": "Hiroshi",
+    "gradeSection": "4B",
+    "mergedInto": "218",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Hiroshi",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
+    "href": "./pinturas/219.html"
+  },
+  {
+    "id": "220",
+    "collectionId": "zona-1",
+    "title": "Hiroshi",
+    "artist": "Hiroshi",
+    "gradeSection": "4B",
+    "mergedInto": "218",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Hiroshi",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
+    "href": "./pinturas/220.html"
+  },
+  {
+    "id": "221",
+    "collectionId": "zona-1",
+    "title": "Huallpa",
+    "artist": "Huallpa",
+    "gradeSection": "5B",
+    "additionalArtworks": [
+      {
+        "image": "imagenes/Zona 1/Huallpa 5B.jpg",
+        "gradeSection": "5B"
+      }
+    ],
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Huallpa",
+    "image": "imagenes/Zona 1/Huallpa 5B 2.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Huallpa 5B 2.jpg",
+    "href": "./pinturas/221.html"
+  },
+  {
+    "id": "222",
+    "collectionId": "zona-1",
+    "title": "Huallpa",
+    "artist": "Huallpa",
+    "gradeSection": "5B",
+    "mergedInto": "221",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Huallpa",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
+    "href": "./pinturas/222.html"
+  },
+  {
+    "id": "223",
+    "collectionId": "zona-1",
+    "title": "José Ignacio",
+    "artist": "José Ignacio",
+    "gradeSection": "5A",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de José Ignacio",
+    "image": "imagenes/Zona 1/José Ignacio 5A.jpg",
+    "src": "./pinturas/imagenes/Zona 1/José Ignacio 5A.jpg",
+    "href": "./pinturas/223.html"
+  },
+  {
+    "id": "224",
+    "collectionId": "zona-1",
+    "title": "Josué",
+    "artist": "Josué",
+    "gradeSection": "4B",
+    "additionalArtworks": [
+      {
+        "image": "imagenes/Zona 1/Josué 4B(2).jpg",
+        "gradeSection": "4B"
+      },
+      {
+        "image": "imagenes/Zona 1/Josué 4B.jpg",
+        "gradeSection": "4B"
+      }
+    ],
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Josué",
+    "image": "imagenes/Zona 1/Josué 4B(1).jpg",
+    "src": "./pinturas/imagenes/Zona 1/Josué 4B(1).jpg",
+    "href": "./pinturas/224.html"
+  },
+  {
+    "id": "225",
+    "collectionId": "zona-1",
+    "title": "Josué",
+    "artist": "Josué",
+    "gradeSection": "4B",
+    "mergedInto": "224",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Josué",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
+    "href": "./pinturas/225.html"
+  },
+  {
+    "id": "226",
+    "collectionId": "zona-1",
+    "title": "Josué",
+    "artist": "Josué",
+    "gradeSection": "4B",
+    "mergedInto": "224",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Josué",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
+    "href": "./pinturas/226.html"
+  },
+  {
+    "id": "227",
+    "collectionId": "zona-1",
+    "title": "Lucas Torres",
+    "artist": "Lucas Torres",
+    "gradeSection": "4B",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Lucas Torres",
+    "image": "imagenes/Zona 1/Lucas Torres 4B.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Lucas Torres 4B.jpg",
+    "href": "./pinturas/227.html"
+  },
+  {
+    "id": "228",
+    "collectionId": "zona-1",
+    "title": "Marcelo Mendoza",
+    "artist": "Marcelo Mendoza",
+    "gradeSection": "5B",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Marcelo Mendoza",
+    "image": "imagenes/Zona 1/Marcelo Mendoza 5B.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Marcelo Mendoza 5B.jpg",
+    "href": "./pinturas/228.html"
+  },
+  {
+    "id": "229",
+    "collectionId": "zona-1",
+    "title": "Matheuss Echegaray P.",
+    "artist": "Matheuss Echegaray P.",
+    "gradeSection": "6B",
+    "mergedInto": "213",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Matheuss Echegaray P.",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
+    "href": "./pinturas/229.html"
+  },
+  {
+    "id": "230",
+    "collectionId": "zona-1",
+    "title": "Moalí",
+    "artist": "Moalí",
+    "gradeSection": "6B",
+    "additionalArtworks": [
+      {
+        "image": "imagenes/Zona 1/Moalí 6B.jpg",
+        "gradeSection": "6B"
+      }
+    ],
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Moalí",
+    "image": "imagenes/Zona 1/Moali 6B 2.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Moali 6B 2.jpg",
+    "href": "./pinturas/230.html"
+  },
+  {
+    "id": "231",
+    "collectionId": "zona-1",
+    "title": "Moalí",
+    "artist": "Moalí",
+    "gradeSection": "6B",
+    "mergedInto": "230",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Moalí",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
+    "href": "./pinturas/231.html"
+  },
+  {
+    "id": "232",
+    "collectionId": "zona-1",
+    "title": "Moreno",
+    "artist": "Moreno",
+    "gradeSection": "5A",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Moreno",
+    "image": "imagenes/Zona 1/Moreno 5A.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Moreno 5A.jpg",
+    "href": "./pinturas/232.html"
+  },
+  {
+    "id": "233",
+    "collectionId": "zona-1",
+    "title": "Nicola Acosta",
+    "artist": "Nicola Acosta",
+    "gradeSection": "4A",
+    "mergedInto": "194",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Nicola Acosta",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
+    "href": "./pinturas/233.html"
+  },
+  {
+    "id": "234",
+    "collectionId": "zona-1",
+    "title": "Pablo",
+    "artist": "Pablo",
+    "gradeSection": "6B",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Pablo",
+    "image": "imagenes/Zona 1/Pablo 6B.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Pablo 6B.jpg",
+    "href": "./pinturas/234.html"
+  },
+  {
+    "id": "235",
+    "collectionId": "zona-1",
+    "title": "Pachas",
+    "artist": "Pachas",
+    "gradeSection": "5A",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Pachas",
+    "image": "imagenes/Zona 1/Pachas 5A.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Pachas 5A.jpg",
+    "href": "./pinturas/235.html"
+  },
+  {
+    "id": "236",
+    "collectionId": "zona-1",
+    "title": "Pedro Barrientos",
+    "artist": "Pedro Barrientos",
+    "gradeSection": "6A",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Pedro Barrientos",
+    "image": "imagenes/Zona 1/Pedro Barrientos 6A.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Pedro Barrientos 6A.jpg",
+    "href": "./pinturas/236.html"
+  },
+  {
+    "id": "237",
+    "collectionId": "zona-1",
+    "title": "Pedro Fernandez",
+    "artist": "Pedro Fernandez",
+    "gradeSection": "4A",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Pedro Fernandez",
+    "image": "imagenes/Zona 1/Pedro Fernandez 4A.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Pedro Fernandez 4A.jpg",
+    "href": "./pinturas/237.html"
+  },
+  {
+    "id": "238",
+    "collectionId": "zona-1",
+    "title": "Pedro Sotelo",
+    "artist": "Pedro Sotelo",
+    "gradeSection": "6B",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Pedro Sotelo",
+    "image": "imagenes/Zona 1/Pedro Sotelo 6B.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Pedro Sotelo 6B.jpg",
+    "href": "./pinturas/238.html"
+  },
+  {
+    "id": "239",
+    "collectionId": "zona-1",
+    "title": "Rinas",
+    "artist": "Rinas",
+    "gradeSection": "5A",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Rinas",
+    "image": "imagenes/Zona 1/Rinas 5A.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Rinas 5A.jpg",
+    "href": "./pinturas/239.html"
+  },
+  {
+    "id": "240",
+    "collectionId": "zona-1",
+    "title": "Rubio",
+    "artist": "Rubio",
+    "gradeSection": "6B",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Rubio",
+    "image": "imagenes/Zona 1/Rubio 6B.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Rubio 6B.jpg",
+    "href": "./pinturas/240.html"
+  },
+  {
+    "id": "241",
+    "collectionId": "zona-1",
+    "title": "Salvador Ramírez",
+    "artist": "Salvador Ramírez",
+    "gradeSection": "6B",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Salvador Ramírez",
+    "image": "imagenes/Zona 1/Salvador Ramírez 6B .jpg",
+    "src": "./pinturas/imagenes/Zona 1/Salvador Ramírez 6B .jpg",
+    "href": "./pinturas/241.html"
+  },
+  {
+    "id": "242",
+    "collectionId": "zona-1",
+    "title": "Sotelo",
+    "artist": "Sotelo",
+    "gradeSection": "5A",
+    "additionalArtworks": [
+      {
+        "image": "imagenes/Zona 1/Sotelo 5A.jpg",
+        "gradeSection": "5A"
+      }
+    ],
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Sotelo",
+    "image": "imagenes/Zona 1/Sotelo 5A 2.jpg",
+    "src": "./pinturas/imagenes/Zona 1/Sotelo 5A 2.jpg",
+    "href": "./pinturas/242.html"
+  },
+  {
+    "id": "243",
+    "collectionId": "zona-1",
+    "title": "Sotelo",
+    "artist": "Sotelo",
+    "gradeSection": "5A",
+    "mergedInto": "242",
+    "subtitle": "Zona 1",
+    "alt": "Pintura de Sotelo",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
+    "href": "./pinturas/243.html"
   }
 ];
 
