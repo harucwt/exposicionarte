@@ -20,8 +20,11 @@ function pageTemplate(collection, paintings) {
 	const description = escapeHtml(collection.description);
 	const cards = paintings.map(painting => {
 		const image = painting.image || 'placeholder.svg';
+		const editableMetadata = painting.editableConfig
+			? ` data-editable-metadata="../pinturas/${escapeHtml(painting.editableConfig)}" data-painting-id="${escapeHtml(painting.id)}"`
+			: '';
 		return `
-				<a class="painting-card" href="../pinturas/${painting.id}.html">
+				<a class="painting-card" href="../pinturas/${painting.id}.html"${editableMetadata}>
 					<div class="painting-card__image">
 						<img src="../pinturas/${escapeHtml(image)}" alt="${escapeHtml(painting.alt)}" loading="lazy">
 						<span>${painting.id}</span>
@@ -32,6 +35,25 @@ function pageTemplate(collection, paintings) {
 					</div>
 				</a>`;
 	}).join('\n');
+	const metadataScript = paintings.some(painting => painting.editableConfig)
+		? `
+	<script>
+		for (const card of document.querySelectorAll('[data-editable-metadata]')) {
+			const updateCard = async () => {
+				const response = await fetch(card.dataset.editableMetadata, { cache: 'no-store' });
+				if (!response.ok) {
+					throw new Error(\`Failed to load editable painting \${card.dataset.paintingId}: \${response.status}\`);
+				}
+				const config = new DOMParser().parseFromString(await response.text(), 'text/html');
+				const artist = config.querySelector('meta[name="painting-artist"]')?.content.trim();
+				const title = artist || \`Pintura \${card.dataset.paintingId}\`;
+				card.querySelector('.painting-card__copy h2').textContent = title;
+				card.querySelector('.painting-card__image img').alt = \`Pintura de \${title}\`;
+			};
+			updateCard().catch(error => console.error(error));
+		}
+	</script>`
+		: '';
 
 	return `<!doctype html>
 <html lang="es">
@@ -53,7 +75,7 @@ function pageTemplate(collection, paintings) {
 	</header>
 	<main class="painting-grid" aria-label="Pinturas de ${title}">
 ${cards}
-	</main>
+	</main>${metadataScript}
 </body>
 </html>
 `;
@@ -94,7 +116,7 @@ export async function generateCategoryPages(paintings, collections) {
 		if (collection.hidden) continue;
 
 		const collectionItems = paintings.filter(painting =>
-			painting.collectionId === collection.id && !painting.mergedInto && painting.visible !== false
+			painting.collectionId === collection.id && !painting.mergedInto
 		);
 		const illustratedItems = collectionItems.filter(painting => painting.image);
 		const items = illustratedItems.length ? illustratedItems : collectionItems;

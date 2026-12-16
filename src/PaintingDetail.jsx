@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import FlipCard from './FlipCard.jsx';
 import { paintings } from './paintings.js';
@@ -26,7 +26,46 @@ if (artworks.length === 0) {
 
 function PaintingDetail() {
 	const [artworkAspectRatios, setArtworkAspectRatios] = useState({});
+	const [editableDetails, setEditableDetails] = useState(null);
+	const [metadataError, setMetadataError] = useState('');
 	const categoryHref = `../categorias/${painting.collectionId}.html`;
+	const artist = editableDetails ? editableDetails.artist : painting.artist || '';
+	const title = painting.editableConfig
+		? artist || `Pintura ${painting.id}`
+		: artist || painting.title;
+
+	useEffect(() => {
+		if (!painting.editableConfig) return undefined;
+
+		let active = true;
+		const configUrl = `./${painting.editableConfig}`;
+		fetch(configUrl, { cache: 'no-store' })
+			.then(response => {
+				if (!response.ok) {
+					throw new Error(`Failed to load painting ${painting.id} metadata: ${response.status}`);
+				}
+				return response.text();
+			})
+			.then(markup => {
+				const config = new DOMParser().parseFromString(markup, 'text/html');
+				const getMetaContent = name =>
+					config.querySelector(`meta[name="${name}"]`)?.content.trim() || '';
+				if (active) {
+					setEditableDetails({
+						artist: getMetaContent('painting-artist'),
+						gradeSection: getMetaContent('painting-grade-section')
+					});
+				}
+			})
+			.catch(error => {
+				console.error(error);
+				if (active) setMetadataError('No se pudo cargar la ficha editable de esta pintura.');
+			});
+
+		return () => {
+			active = false;
+		};
+	}, []);
 
 	return (
 		<>
@@ -34,12 +73,15 @@ function PaintingDetail() {
 			<main className="painting-page">
 				<header className="painting-heading">
 					<p className="painting-number">Catálogo · {painting.id}</p>
-					<h1>{painting.title}</h1>
+					<h1>{title}</h1>
 				</header>
 
-				<section className="painting-card-section" aria-label={`Tarjetas de ${painting.title}`}>
+				<section className="painting-card-section" aria-label={`Tarjetas de ${title}`}>
 					{artworks.map((artwork, index) => {
 						const artworkKey = artwork.image || `placeholder-${index}`;
+						const gradeSection = editableDetails
+							? editableDetails.gradeSection
+							: artwork.gradeSection;
 						const handleArtworkLoad = event => {
 							const { naturalWidth, naturalHeight } = event.currentTarget;
 							if (!naturalWidth || !naturalHeight) return;
@@ -56,12 +98,14 @@ function PaintingDetail() {
 								key={artworkKey}
 								className="painting-flip-card"
 								aspectRatio={artworkAspectRatios[artworkKey]}
-								ariaLabel={`Tarjeta ${index + 1} de ${artworks.length} de ${painting.title}. Pulsa o arrastra para ver la ficha técnica.`}
+								ariaLabel={`Tarjeta ${index + 1} de ${artworks.length} de ${title}. Pulsa o arrastra para ver la ficha técnica.`}
 								front={
 									<img
 										className="painting-art"
 										src={artwork.image ? `./${artwork.image}` : './placeholder.svg'}
-										alt={artwork.alt || `Pintura de ${painting.artist || painting.title}`}
+										alt={painting.editableConfig
+											? `Pintura de ${title}`
+											: artwork.alt || `Pintura de ${artist || title}`}
 										onLoad={handleArtworkLoad}
 									/>
 								}
@@ -69,9 +113,9 @@ function PaintingDetail() {
 									<div className="painting-card-back">
 										<p className="card-eyebrow">Ficha técnica</p>
 										<dl className="painting-facts">
-											<div><dt>Artista</dt><dd>{painting.artist || 'Por definir'}</dd></div>
-											{artwork.gradeSection && (
-												<div><dt>Grado y sección</dt><dd>{artwork.gradeSection}</dd></div>
+											<div><dt>Artista</dt><dd>{artist || 'Por definir'}</dd></div>
+											{gradeSection && (
+												<div><dt>Grado y sección</dt><dd>{gradeSection}</dd></div>
 											)}
 										</dl>
 									</div>
@@ -99,6 +143,7 @@ function PaintingDetail() {
 						);
 					})}
 					<p className="card-hint">Haz clic o arrastra la tarjeta para voltearla</p>
+					{metadataError && <p role="alert">{metadataError}</p>}
 				</section>
 			</main>
 		</>

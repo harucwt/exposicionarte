@@ -40,11 +40,6 @@ async function readEditablePainting(paintingId) {
 		throw error;
 	}
 
-	const visibleValue = readMetaContent(html, 'painting-visible', paintingId).toLowerCase();
-	if (visibleValue !== 'true' && visibleValue !== 'false') {
-		throw new Error(`Painting ${paintingId} visibility must be "true" or "false".`);
-	}
-
 	const image = readMetaContent(html, 'painting-image', paintingId);
 	if (!isValidImagePath(image) || !image.startsWith('imagenes/Zona 2/')) {
 		throw new Error(`Invalid image filename for editable painting ${paintingId}.`);
@@ -52,7 +47,6 @@ async function readEditablePainting(paintingId) {
 	await access(resolve(projectRoot, 'pinturas', image));
 
 	return {
-		visible: visibleValue === 'true',
 		artist: readMetaContent(html, 'painting-artist', paintingId),
 		gradeSection: readMetaContent(html, 'painting-grade-section', paintingId),
 		image
@@ -106,7 +100,7 @@ export async function generatePaintings() {
 					: {}),
 				...(additionalArtworks.length ? { additionalArtworks } : {}),
 				...(override.mergedInto ? { mergedInto: override.mergedInto } : {}),
-				visible: editablePainting?.visible ?? override.visible !== false,
+				...(editablePainting ? { editableConfig: `pendientes-zona-2/${id}.html` } : {}),
 				subtitle,
 				alt,
 				image,
