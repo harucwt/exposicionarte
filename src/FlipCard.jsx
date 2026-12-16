@@ -42,6 +42,7 @@ export default function FlipCard({
 	damping = 20,
 	width = 300,
 	height = 400,
+	aspectRatio,
 	radius = 22,
 	background = '#27272a',
 	color = '#f5f5f5',
@@ -243,6 +244,7 @@ export default function FlipCard({
 			style={{
 				'--fc-w': `${width}px`,
 				'--fc-h': `${height}px`,
+				'--fc-aspect': aspectRatio,
 				'--fc-radius': `${radius}px`,
 				'--fc-bg': background,
 				'--fc-ink': color,
