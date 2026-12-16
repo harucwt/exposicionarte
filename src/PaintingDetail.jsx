@@ -28,11 +28,40 @@ function PaintingDetail() {
 	const [artworkAspectRatios, setArtworkAspectRatios] = useState({});
 	const [editableDetails, setEditableDetails] = useState(null);
 	const [metadataError, setMetadataError] = useState('');
+	const [deviceTiltEnabled, setDeviceTiltEnabled] = useState(false);
+	const [motionError, setMotionError] = useState('');
+	const [supportsDeviceOrientation] = useState(
+		() => typeof window.DeviceOrientationEvent !== 'undefined'
+	);
 	const categoryHref = `../categorias/${painting.collectionId}.html`;
 	const artist = editableDetails ? editableDetails.artist : painting.artist || '';
 	const title = painting.editableConfig
 		? artist || `Pintura ${painting.id}`
 		: artist || painting.title;
+
+	const toggleDeviceTilt = async () => {
+		if (deviceTiltEnabled) {
+			setDeviceTiltEnabled(false);
+			setMotionError('');
+			return;
+		}
+
+		setMotionError('');
+		try {
+			const requestPermission = window.DeviceOrientationEvent.requestPermission;
+			if (typeof requestPermission === 'function') {
+				const permission = await requestPermission.call(window.DeviceOrientationEvent);
+				if (permission !== 'granted') {
+					setMotionError('No se concedió permiso para usar el movimiento del dispositivo.');
+					return;
+				}
+			}
+			setDeviceTiltEnabled(true);
+		} catch (error) {
+			console.error(error);
+			setMotionError('No se pudo activar el movimiento. Revisa los permisos del navegador.');
+		}
+	};
 
 	useEffect(() => {
 		if (!painting.editableConfig) return undefined;
@@ -80,6 +109,16 @@ function PaintingDetail() {
 					className={`painting-card-section${artworks.length === 1 ? ' painting-card-section--single' : ''}`}
 					aria-label={`Tarjetas de ${title}`}
 				>
+					{supportsDeviceOrientation && (
+						<button
+							className="motion-toggle"
+							type="button"
+							aria-pressed={deviceTiltEnabled}
+							onClick={toggleDeviceTilt}
+						>
+							{deviceTiltEnabled ? 'Desactivar movimiento' : 'Mover con el dispositivo'}
+						</button>
+					)}
 					{artworks.map((artwork, index) => {
 						const artworkKey = artwork.image || `placeholder-${index}`;
 						const gradeSection = editableDetails
@@ -101,6 +140,7 @@ function PaintingDetail() {
 								key={artworkKey}
 								className="painting-flip-card"
 								aspectRatio={artworkAspectRatios[artworkKey]}
+								deviceTilt={deviceTiltEnabled}
 								ariaLabel={`Tarjeta ${index + 1} de ${artworks.length} de ${title}. Pulsa o arrastra para ver la ficha técnica.`}
 								front={
 									<img
@@ -145,8 +185,13 @@ function PaintingDetail() {
 							/>
 						);
 					})}
-					<p className="card-hint">Haz clic o arrastra la tarjeta para voltearla</p>
+					<p className="card-hint">
+						{deviceTiltEnabled
+							? 'Inclina el dispositivo para inspeccionar la pintura. Toca la tarjeta para voltearla.'
+							: 'Haz clic o arrastra la tarjeta para voltearla'}
+					</p>
 					{metadataError && <p role="alert">{metadataError}</p>}
+					{motionError && <p className="motion-error" role="alert">{motionError}</p>}
 				</section>
 			</main>
 		</>

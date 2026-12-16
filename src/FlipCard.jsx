@@ -19,6 +19,7 @@ const FLING = 0.16;
 const HISTORY_MS = 90;
 
 const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+const wrapDegrees = value => ((value + 180) % 360 + 360) % 360 - 180;
 const snap = degrees => Math.round(degrees / 180) * 180;
 const isBack = degrees => Math.abs(Math.round(degrees / 180)) % 2 === 1;
 
@@ -33,6 +34,7 @@ export default function FlipCard({
 	draggable = true,
 	dragDistance = 0,
 	tilt = true,
+	deviceTilt = false,
 	tiltMax = 12,
 	glare = true,
 	glareOpacity = 0.22,
@@ -122,6 +124,33 @@ export default function FlipCard({
 		if (disabled) rest();
 	}, [disabled]);
 
+	useEffect(() => {
+		if (!deviceTilt || !tilt || reduce || disabled) return undefined;
+
+		let baseline = null;
+		const onDeviceOrientation = event => {
+			if (event.beta === null || event.gamma === null) return;
+			if (!baseline) {
+				baseline = { beta: event.beta, gamma: event.gamma };
+				return;
+			}
+
+			const deltaBeta = wrapDegrees(event.beta - baseline.beta);
+			const deltaGamma = wrapDegrees(event.gamma - baseline.gamma);
+			tiltX.set(clamp(-deltaBeta * 0.65, -tiltMax, tiltMax));
+			tiltY.set(clamp(deltaGamma * 0.65, -tiltMax, tiltMax));
+			gx.set(clamp(50 + deltaGamma, 0, 100));
+			gy.set(clamp(50 + deltaBeta, 0, 100));
+			sheen.set(Math.min(1, Math.hypot(deltaBeta, deltaGamma) / Math.max(tiltMax, 1)));
+		};
+
+		window.addEventListener('deviceorientation', onDeviceOrientation, { passive: true });
+		return () => {
+			window.removeEventListener('deviceorientation', onDeviceOrientation);
+			rest();
+		};
+	}, [deviceTilt, tilt, reduce, disabled, tiltMax, tiltX, tiltY, gx, gy, sheen]);
+
 	const onPointerDown = event => {
 		if (disabled || event.button !== 0 || grip.current) return;
 		event.currentTarget.setPointerCapture(event.pointerId);
@@ -177,7 +206,7 @@ export default function FlipCard({
 			event.currentTarget.releasePointerCapture(event.pointerId);
 		}
 		setDragging(false);
-		if (event.pointerType === 'touch' || !rootRef.current?.matches(':hover')) rest();
+		if (!deviceTilt && (event.pointerType === 'touch' || !rootRef.current?.matches(':hover'))) rest();
 		if (!gesture.moved) {
 			if (!cancelled && flipOnClick) flip(false);
 			else settle(target.current, 0, false);
@@ -236,7 +265,7 @@ export default function FlipCard({
 				if (!reduce && !disabled && event.pointerType !== 'touch') lift.set(hoverScale);
 			}}
 			onPointerLeave={() => {
-				if (!grip.current) rest();
+				if (!grip.current && !deviceTilt) rest();
 			}}
 			onKeyDown={onKeyDown}
 			onClick={onClick}
