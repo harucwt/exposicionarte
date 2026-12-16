@@ -59,11 +59,12 @@
       "id": "zona-2",
       "title": "Zona 2",
       "description": "Pinturas de la zona 2 de la exposición.",
-      "count": 25,
+      "count": 53,
       "accent": "#a7f3d0",
       "hidden": true,
       "paintingCollectionId": "color-transforma-paisaje",
-      "redirectTo": "color-transforma-paisaje"
+      "redirectTo": "color-transforma-paisaje",
+      "editableStartId": 269
     }
   ],
   "overrides": {

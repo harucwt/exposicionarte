@@ -15,7 +15,7 @@ const categoryItems = collections
 	.filter(collection => !collection.hidden)
 	.map((collection, index) => {
 		const collectionItems = paintings.filter(painting =>
-			painting.collectionId === collection.id && !painting.mergedInto
+			painting.collectionId === collection.id && !painting.mergedInto && painting.visible !== false
 		);
 		const illustratedItems = collectionItems.filter(painting => painting.image);
 		const visibleItems = illustratedItems.length ? illustratedItems : collectionItems;

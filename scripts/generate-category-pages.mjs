@@ -94,7 +94,7 @@ export async function generateCategoryPages(paintings, collections) {
 		if (collection.hidden) continue;
 
 		const collectionItems = paintings.filter(painting =>
-			painting.collectionId === collection.id && !painting.mergedInto
+			painting.collectionId === collection.id && !painting.mergedInto && painting.visible !== false
 		);
 		const illustratedItems = collectionItems.filter(painting => painting.image);
 		const items = illustratedItems.length ? illustratedItems : collectionItems;
