@@ -84,6 +84,10 @@ body {
 	gap: 16px;
 }
 
+.painting-card-section--single {
+	grid-template-columns: minmax(0, 360px);
+}
+
 .flip-card.painting-flip-card {
 	width: min(360px, 100%);
 	height: auto;

@@ -76,7 +76,10 @@ function PaintingDetail() {
 					<h1>{title}</h1>
 				</header>
 
-				<section className="painting-card-section" aria-label={`Tarjetas de ${title}`}>
+				<section
+					className={`painting-card-section${artworks.length === 1 ? ' painting-card-section--single' : ''}`}
+					aria-label={`Tarjetas de ${title}`}
+				>
 					{artworks.map((artwork, index) => {
 						const artworkKey = artwork.image || `placeholder-${index}`;
 						const gradeSection = editableDetails
