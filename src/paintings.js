@@ -3383,10 +3383,12 @@ export const paintings = [
   {
     "id": "269",
     "collectionId": "color-transforma-paisaje",
-    "title": "Pintura 269",
-    "visible": false,
+    "title": "test artist",
+    "artist": "test artist",
+    "gradeSection": "test gradee",
+    "visible": true,
     "subtitle": "Zona 2",
-    "alt": "Pintura de Pintura 269",
+    "alt": "Pintura de test artist",
     "image": "imagenes/Zona 2/269.jpg",
     "src": "./pinturas/imagenes/Zona 2/269.jpg",
     "href": "./pinturas/269.html"
