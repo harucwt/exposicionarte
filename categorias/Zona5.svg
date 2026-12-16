@@ -4,7 +4,8 @@
 <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
 	 width="198.425px" height="198.426px" viewBox="0 0 198.425 198.426" enable-background="new 0 0 198.425 198.426"
 	 xml:space="preserve">
-<g>
+<rect width="198.425" height="198.426" fill="#FFFFFF"/>
+<g transform="translate(11.9055 11.9056) scale(0.88)">
 	<path fill="#FFFFFF" d="M198.425,99.213c0,54.792-44.418,99.214-99.214,99.214C44.416,198.427,0,154.005,0,99.213
 		C0,44.414,44.416-0.001,99.211-0.001C154.007-0.001,198.425,44.414,198.425,99.213z"/>
 	<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="44.9434" y1="21.6709" x2="153.6994" y2="176.9906">
