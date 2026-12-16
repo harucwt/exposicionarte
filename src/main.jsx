@@ -13,7 +13,7 @@ const navigationItems = [
 
 const categoryItems = collections
 	.filter(collection => !collection.hidden)
-	.map((collection, index) => {
+	.map(collection => {
 		const collectionItems = paintings.filter(painting =>
 			painting.collectionId === collection.id && !painting.mergedInto
 		);
@@ -22,7 +22,7 @@ const categoryItems = collections
 
 		return {
 			id: collection.id,
-			src: `./categorias/${String(index + 1).padStart(2, '0')}.svg`,
+			src: `./categorias/${collection.coverImage}`,
 			alt: `Categoría ${collection.title}`,
 			title: collection.title,
 			subtitle: `${visibleItems.length} obras`,
