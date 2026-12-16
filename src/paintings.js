@@ -53,6 +53,16 @@ export const collections = [
     "hidden": true,
     "paintingCollectionId": "descubriendo-el-color",
     "redirectTo": "descubriendo-el-color"
+  },
+  {
+    "id": "zona-2",
+    "title": "Zona 2",
+    "description": "Pinturas de la zona 2 de la exposición.",
+    "count": 25,
+    "accent": "#a7f3d0",
+    "hidden": true,
+    "paintingCollectionId": "color-transforma-paisaje",
+    "redirectTo": "color-transforma-paisaje"
   }
 ];
 
@@ -2781,6 +2791,325 @@ export const paintings = [
     "image": null,
     "src": "./pinturas/placeholder.svg",
     "href": "./pinturas/243.html"
+  },
+  {
+    "id": "244",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Bhowmik",
+    "artist": "Bhowmik",
+    "gradeSection": "4A",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Bhowmik",
+    "image": "imagenes/Zona 2/Bhowmik 4A.jpg",
+    "src": "./pinturas/imagenes/Zona 2/Bhowmik 4A.jpg",
+    "href": "./pinturas/244.html"
+  },
+  {
+    "id": "245",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Bullón",
+    "artist": "Bullón",
+    "gradeSection": "4B",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Bullón",
+    "image": "imagenes/Zona 2/Bullón 4B.jpg",
+    "src": "./pinturas/imagenes/Zona 2/Bullón 4B.jpg",
+    "href": "./pinturas/245.html"
+  },
+  {
+    "id": "246",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Carbonel",
+    "artist": "Carbonel",
+    "gradeSection": "5A",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Carbonel",
+    "image": "imagenes/Zona 2/Carbonel 5A.jpg",
+    "src": "./pinturas/imagenes/Zona 2/Carbonel 5A.jpg",
+    "href": "./pinturas/246.html"
+  },
+  {
+    "id": "247",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Cumpa",
+    "artist": "Cumpa",
+    "gradeSection": "6B",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Cumpa",
+    "image": "imagenes/Zona 2/Cumpa 6B.jpg",
+    "src": "./pinturas/imagenes/Zona 2/Cumpa 6B.jpg",
+    "href": "./pinturas/247.html"
+  },
+  {
+    "id": "248",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Córdova",
+    "artist": "Córdova",
+    "gradeSection": "4B",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Córdova",
+    "image": "imagenes/Zona 2/Córdova 4B.jpg",
+    "src": "./pinturas/imagenes/Zona 2/Córdova 4B.jpg",
+    "href": "./pinturas/248.html"
+  },
+  {
+    "id": "249",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Deza",
+    "artist": "Deza",
+    "gradeSection": "6B",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Deza",
+    "image": "imagenes/Zona 2/Deza 6B.jpg",
+    "src": "./pinturas/imagenes/Zona 2/Deza 6B.jpg",
+    "href": "./pinturas/249.html"
+  },
+  {
+    "id": "250",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Egusquiza",
+    "artist": "Egusquiza",
+    "gradeSection": "4A",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Egusquiza",
+    "image": "imagenes/Zona 2/Egusquiza 4A.jpg",
+    "src": "./pinturas/imagenes/Zona 2/Egusquiza 4A.jpg",
+    "href": "./pinturas/250.html"
+  },
+  {
+    "id": "251",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Fernández",
+    "artist": "Fernández",
+    "gradeSection": "6A",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Fernández",
+    "image": "imagenes/Zona 2/Fernández 6A.jpg",
+    "src": "./pinturas/imagenes/Zona 2/Fernández 6A.jpg",
+    "href": "./pinturas/251.html"
+  },
+  {
+    "id": "252",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Ferrer",
+    "artist": "Ferrer",
+    "gradeSection": "4B",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Ferrer",
+    "image": "imagenes/Zona 2/Ferrer 4B.jpg",
+    "src": "./pinturas/imagenes/Zona 2/Ferrer 4B.jpg",
+    "href": "./pinturas/252.html"
+  },
+  {
+    "id": "253",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Flores",
+    "artist": "Flores",
+    "gradeSection": "4A",
+    "additionalArtworks": [
+      {
+        "image": "imagenes/Zona 2/Flores 4A(1).jpg",
+        "gradeSection": "4A"
+      },
+      {
+        "image": "imagenes/Zona 2/Flores 4A(2).jpg",
+        "gradeSection": "4A"
+      }
+    ],
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Flores",
+    "image": "imagenes/Zona 2/Flores 4A.jpg",
+    "src": "./pinturas/imagenes/Zona 2/Flores 4A.jpg",
+    "href": "./pinturas/253.html"
+  },
+  {
+    "id": "254",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Flores",
+    "artist": "Flores",
+    "gradeSection": "4A",
+    "mergedInto": "253",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Flores",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
+    "href": "./pinturas/254.html"
+  },
+  {
+    "id": "255",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Flores",
+    "artist": "Flores",
+    "gradeSection": "4A",
+    "mergedInto": "253",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Flores",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
+    "href": "./pinturas/255.html"
+  },
+  {
+    "id": "256",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Lavado",
+    "artist": "Lavado",
+    "gradeSection": "1B",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Lavado",
+    "image": "imagenes/Zona 2/Lavado 1B.jpg",
+    "src": "./pinturas/imagenes/Zona 2/Lavado 1B.jpg",
+    "href": "./pinturas/256.html"
+  },
+  {
+    "id": "257",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Maya",
+    "artist": "Maya",
+    "gradeSection": "3A",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Maya",
+    "image": "imagenes/Zona 2/Maya 3A.jpg",
+    "src": "./pinturas/imagenes/Zona 2/Maya 3A.jpg",
+    "href": "./pinturas/257.html"
+  },
+  {
+    "id": "258",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Moreno",
+    "artist": "Moreno",
+    "gradeSection": "6A",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Moreno",
+    "image": "imagenes/Zona 2/Moreno 6A.jpg",
+    "src": "./pinturas/imagenes/Zona 2/Moreno 6A.jpg",
+    "href": "./pinturas/258.html"
+  },
+  {
+    "id": "259",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Morriberon",
+    "artist": "Morriberon",
+    "gradeSection": "5A",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Morriberon",
+    "image": "imagenes/Zona 2/Morriberon 5A.jpg",
+    "src": "./pinturas/imagenes/Zona 2/Morriberon 5A.jpg",
+    "href": "./pinturas/259.html"
+  },
+  {
+    "id": "260",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Navarro",
+    "artist": "Navarro",
+    "gradeSection": "4B",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Navarro",
+    "image": "imagenes/Zona 2/Navarro 4B.jpg",
+    "src": "./pinturas/imagenes/Zona 2/Navarro 4B.jpg",
+    "href": "./pinturas/260.html"
+  },
+  {
+    "id": "261",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Pachas",
+    "artist": "Pachas",
+    "gradeSection": "4A",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Pachas",
+    "image": "imagenes/Zona 2/Pachas 4A.jpg",
+    "src": "./pinturas/imagenes/Zona 2/Pachas 4A.jpg",
+    "href": "./pinturas/261.html"
+  },
+  {
+    "id": "262",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Quispe",
+    "artist": "Quispe",
+    "gradeSection": "5B",
+    "additionalArtworks": [
+      {
+        "image": "imagenes/Zona 2/Quispe 5B(1).jpg",
+        "gradeSection": "5B"
+      }
+    ],
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Quispe",
+    "image": "imagenes/Zona 2/Quispe 5B.jpg",
+    "src": "./pinturas/imagenes/Zona 2/Quispe 5B.jpg",
+    "href": "./pinturas/262.html"
+  },
+  {
+    "id": "263",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Quispe",
+    "artist": "Quispe",
+    "gradeSection": "5B",
+    "mergedInto": "262",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Quispe",
+    "image": null,
+    "src": "./pinturas/placeholder.svg",
+    "href": "./pinturas/263.html"
+  },
+  {
+    "id": "264",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Ramirez",
+    "artist": "Ramirez",
+    "gradeSection": "5A",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Ramirez",
+    "image": "imagenes/Zona 2/Ramirez 5A.jpg",
+    "src": "./pinturas/imagenes/Zona 2/Ramirez 5A.jpg",
+    "href": "./pinturas/264.html"
+  },
+  {
+    "id": "265",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Vasquez",
+    "artist": "Vasquez",
+    "gradeSection": "6B",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Vasquez",
+    "image": "imagenes/Zona 2/Vasquez 6B.jpg",
+    "src": "./pinturas/imagenes/Zona 2/Vasquez 6B.jpg",
+    "href": "./pinturas/265.html"
+  },
+  {
+    "id": "266",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Velásquez",
+    "artist": "Velásquez",
+    "gradeSection": "3A",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Velásquez",
+    "image": "imagenes/Zona 2/Velásquez 3A.jpg",
+    "src": "./pinturas/imagenes/Zona 2/Velásquez 3A.jpg",
+    "href": "./pinturas/266.html"
+  },
+  {
+    "id": "267",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Villanueva",
+    "artist": "Villanueva",
+    "gradeSection": "5B",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Villanueva",
+    "image": "imagenes/Zona 2/Villanueva 5B.jpg",
+    "src": "./pinturas/imagenes/Zona 2/Villanueva 5B.jpg",
+    "href": "./pinturas/267.html"
+  },
+  {
+    "id": "268",
+    "collectionId": "color-transforma-paisaje",
+    "title": "Yurivilca",
+    "artist": "Yurivilca",
+    "gradeSection": "4B",
+    "subtitle": "Zona 2",
+    "alt": "Pintura de Yurivilca",
+    "image": "imagenes/Zona 2/Yurivilca 4B.jpg",
+    "src": "./pinturas/imagenes/Zona 2/Yurivilca 4B.jpg",
+    "href": "./pinturas/268.html"
   }
 ];
 
