@@ -12,7 +12,7 @@ const navigationItems = [
 ];
 
 const categoryItems = collections
-	.filter(collection => !collection.hidden)
+	.filter(collection => !collection.hidden && !collection.hiddenFromMenu)
 	.map(collection => {
 		const collectionItems = paintings.filter(painting =>
 			painting.collectionId === collection.id && !painting.mergedInto

@@ -29,7 +29,8 @@ export const collections = [
     "description": "Obras donde el color se convierte en lenguaje, energía y sentimiento.",
     "count": 30,
     "accent": "#f472b6",
-    "coverImage": "zona4.jpg"
+    "coverImage": "zona4.jpg",
+    "hiddenFromMenu": true
   },
   {
     "id": "ib",
@@ -37,7 +38,8 @@ export const collections = [
     "description": "Selección vinculada al proceso creativo, la investigación y el programa IB.",
     "count": 30,
     "accent": "#93c5fd",
-    "coverImage": "Zona5.svg"
+    "coverImage": "Zona5.svg",
+    "hiddenFromMenu": true
   },
   {
     "id": "zona-3",
