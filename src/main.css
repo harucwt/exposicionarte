@@ -117,6 +117,16 @@ a {
 	line-height: 1.7;
 }
 
+.info-section a {
+	color: #d6a9e7;
+	text-underline-offset: 0.18em;
+}
+
+.info-section a:hover,
+.info-section a:focus-visible {
+	color: #fff;
+}
+
 @media (max-width: 720px) {
 	.exhibition-home {
 		padding-inline: 12px;

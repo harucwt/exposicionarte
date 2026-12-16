@@ -98,7 +98,10 @@ function App() {
 					<p className="eyebrow">Créditos</p>
 					<h2 id="credits-title">Créditos</h2>
 					<p>
-						(creditos o no se que poner aca)
+						Diseño y desarrollo por Harold (haru / はる):{' '}
+						<a href="https://guns.lol/harucwt" target="_blank" rel="noopener noreferrer">
+							guns.lol
+						</a>
 					</p>
 				</section>
 			</main>
